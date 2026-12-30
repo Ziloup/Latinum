@@ -3,11 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#7b1e1e" />
+    <meta name="theme-color" content="#090d12" />
     <meta name="description" content="Latinum — Lateinische Klassiker Satz für Satz lesen." />
     <link rel="icon" type="image/png" href="/icons/pwa-192x192.png" />
     <link rel="apple-touch-icon" href="/icons/pwa-192x192.png" />
     <title>Latinum</title>
+    <script>
+      try {
+        const theme = localStorage.getItem('latinum.theme.v1');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        }
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
