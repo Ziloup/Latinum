@@ -1,0 +1,955 @@
+{
+  "id": "phaedrus-lupus-et-agnus",
+  "language": "de",
+  "sentences": [
+    {
+      "id": "de-s001",
+      "text": "Einem Bache war ein Wolf und Lamm gekommen, den Durst zu stillen.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Einem"
+        },
+        {
+          "i": 1,
+          "text": "Bache"
+        },
+        {
+          "i": 2,
+          "text": "war"
+        },
+        {
+          "i": 3,
+          "text": "ein"
+        },
+        {
+          "i": 4,
+          "text": "Wolf"
+        },
+        {
+          "i": 5,
+          "text": "und"
+        },
+        {
+          "i": 6,
+          "text": "Lamm"
+        },
+        {
+          "i": 7,
+          "text": "gekommen,"
+        },
+        {
+          "i": 8,
+          "text": "den"
+        },
+        {
+          "i": 9,
+          "text": "Durst"
+        },
+        {
+          "i": 10,
+          "text": "zu"
+        },
+        {
+          "i": 11,
+          "text": "stillen."
+        }
+      ],
+      "alignment": {
+        "la": "s001",
+        "map": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s002",
+      "text": "Oben stand der Wolf, und unten tief das Lamm.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Oben"
+        },
+        {
+          "i": 1,
+          "text": "stand"
+        },
+        {
+          "i": 2,
+          "text": "der"
+        },
+        {
+          "i": 3,
+          "text": "Wolf,"
+        },
+        {
+          "i": 4,
+          "text": "und"
+        },
+        {
+          "i": 5,
+          "text": "unten"
+        },
+        {
+          "i": 6,
+          "text": "tief"
+        },
+        {
+          "i": 7,
+          "text": "das"
+        },
+        {
+          "i": 8,
+          "text": "Lamm."
+        }
+      ],
+      "alignment": {
+        "la": "s002",
+        "map": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s003",
+      "text": "Da suchte vom gierigen Rachen der Räuber angereizt Gelegenheit zum Zanke:",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Da"
+        },
+        {
+          "i": 1,
+          "text": "suchte"
+        },
+        {
+          "i": 2,
+          "text": "vom"
+        },
+        {
+          "i": 3,
+          "text": "gierigen"
+        },
+        {
+          "i": 4,
+          "text": "Rachen"
+        },
+        {
+          "i": 5,
+          "text": "der"
+        },
+        {
+          "i": 6,
+          "text": "Räuber"
+        },
+        {
+          "i": 7,
+          "text": "angereizt"
+        },
+        {
+          "i": 8,
+          "text": "Gelegenheit"
+        },
+        {
+          "i": 9,
+          "text": "zum"
+        },
+        {
+          "i": 10,
+          "text": "Zanke:"
+        }
+      ],
+      "alignment": {
+        "la": "s003",
+        "map": [
+          [
+            0,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            5,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s004",
+      "text": "Was machst du, spricht er, mir das Wasser trübe, hier, da ich trinken will?",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Was"
+        },
+        {
+          "i": 1,
+          "text": "machst"
+        },
+        {
+          "i": 2,
+          "text": "du,"
+        },
+        {
+          "i": 3,
+          "text": "spricht"
+        },
+        {
+          "i": 4,
+          "text": "er,"
+        },
+        {
+          "i": 5,
+          "text": "mir"
+        },
+        {
+          "i": 6,
+          "text": "das"
+        },
+        {
+          "i": 7,
+          "text": "Wasser"
+        },
+        {
+          "i": 8,
+          "text": "trübe,"
+        },
+        {
+          "i": 9,
+          "text": "hier,"
+        },
+        {
+          "i": 10,
+          "text": "da"
+        },
+        {
+          "i": 11,
+          "text": "ich"
+        },
+        {
+          "i": 12,
+          "text": "trinken"
+        },
+        {
+          "i": 13,
+          "text": "will?"
+        }
+      ],
+      "alignment": {
+        "la": "s004",
+        "map": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            6,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s005",
+      "text": "Das Lamm erwiderte bebend: Wie kann ich das, worüber, Wolf, du klagst?",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Das"
+        },
+        {
+          "i": 1,
+          "text": "Lamm"
+        },
+        {
+          "i": 2,
+          "text": "erwiderte"
+        },
+        {
+          "i": 3,
+          "text": "bebend:"
+        },
+        {
+          "i": 4,
+          "text": "Wie"
+        },
+        {
+          "i": 5,
+          "text": "kann"
+        },
+        {
+          "i": 6,
+          "text": "ich"
+        },
+        {
+          "i": 7,
+          "text": "das,"
+        },
+        {
+          "i": 8,
+          "text": "worüber,"
+        },
+        {
+          "i": 9,
+          "text": "Wolf,"
+        },
+        {
+          "i": 10,
+          "text": "du"
+        },
+        {
+          "i": 11,
+          "text": "klagst?"
+        }
+      ],
+      "alignment": {
+        "la": "s005",
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            8,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s006",
+      "text": "Von dir läuft ja der Fluß herab zu mir.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Von"
+        },
+        {
+          "i": 1,
+          "text": "dir"
+        },
+        {
+          "i": 2,
+          "text": "läuft"
+        },
+        {
+          "i": 3,
+          "text": "ja"
+        },
+        {
+          "i": 4,
+          "text": "der"
+        },
+        {
+          "i": 5,
+          "text": "Fluß"
+        },
+        {
+          "i": 6,
+          "text": "herab"
+        },
+        {
+          "i": 7,
+          "text": "zu"
+        },
+        {
+          "i": 8,
+          "text": "mir."
+        }
+      ],
+      "alignment": {
+        "la": "s006",
+        "map": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s007",
+      "text": "So abgewiesen, kraft der Wahrheit, sprach der Wolf: Du hast — sechs Monden ist's — mir Uebels nachgeredet.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "So"
+        },
+        {
+          "i": 1,
+          "text": "abgewiesen,"
+        },
+        {
+          "i": 2,
+          "text": "kraft"
+        },
+        {
+          "i": 3,
+          "text": "der"
+        },
+        {
+          "i": 4,
+          "text": "Wahrheit,"
+        },
+        {
+          "i": 5,
+          "text": "sprach"
+        },
+        {
+          "i": 6,
+          "text": "der"
+        },
+        {
+          "i": 7,
+          "text": "Wolf:"
+        },
+        {
+          "i": 8,
+          "text": "Du"
+        },
+        {
+          "i": 9,
+          "text": "hast"
+        },
+        {
+          "i": 10,
+          "text": "—"
+        },
+        {
+          "i": 11,
+          "text": "sechs"
+        },
+        {
+          "i": 12,
+          "text": "Monden"
+        },
+        {
+          "i": 13,
+          "text": "ist's"
+        },
+        {
+          "i": 14,
+          "text": "—"
+        },
+        {
+          "i": 15,
+          "text": "mir"
+        },
+        {
+          "i": 16,
+          "text": "Uebels"
+        },
+        {
+          "i": 17,
+          "text": "nachgeredet."
+        }
+      ],
+      "alignment": {
+        "la": "s007",
+        "map": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            17
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s008",
+      "text": "Das Lamm erwiderte: Da war ich noch nicht geboren.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Das"
+        },
+        {
+          "i": 1,
+          "text": "Lamm"
+        },
+        {
+          "i": 2,
+          "text": "erwiderte:"
+        },
+        {
+          "i": 3,
+          "text": "Da"
+        },
+        {
+          "i": 4,
+          "text": "war"
+        },
+        {
+          "i": 5,
+          "text": "ich"
+        },
+        {
+          "i": 6,
+          "text": "noch"
+        },
+        {
+          "i": 7,
+          "text": "nicht"
+        },
+        {
+          "i": 8,
+          "text": "geboren."
+        }
+      ],
+      "alignment": {
+        "la": "s008",
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            3,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s009a",
+      "text": "So hats, beim Herkules! dein Vater doch gethan.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "So"
+        },
+        {
+          "i": 1,
+          "text": "hats,"
+        },
+        {
+          "i": 2,
+          "text": "beim"
+        },
+        {
+          "i": 3,
+          "text": "Herkules!"
+        },
+        {
+          "i": 4,
+          "text": "dein"
+        },
+        {
+          "i": 5,
+          "text": "Vater"
+        },
+        {
+          "i": 6,
+          "text": "doch"
+        },
+        {
+          "i": 7,
+          "text": "gethan."
+        }
+      ],
+      "alignment": {
+        "la": "s009",
+        "map": [
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s009b",
+      "text": "Er spricht's, ergreift und tötets ungerechter Weise.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Er"
+        },
+        {
+          "i": 1,
+          "text": "spricht's,"
+        },
+        {
+          "i": 2,
+          "text": "ergreift"
+        },
+        {
+          "i": 3,
+          "text": "und"
+        },
+        {
+          "i": 4,
+          "text": "tötets"
+        },
+        {
+          "i": 5,
+          "text": "ungerechter"
+        },
+        {
+          "i": 6,
+          "text": "Weise."
+        }
+      ],
+      "alignment": {
+        "la": "s009",
+        "map": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "id": "de-s010",
+      "text": "Der Menschen wegen ward die Fabel aufgeschrieben, die mit Erdichtungen die Unschuld unterdrücken.",
+      "tokens": [
+        {
+          "i": 0,
+          "text": "Der"
+        },
+        {
+          "i": 1,
+          "text": "Menschen"
+        },
+        {
+          "i": 2,
+          "text": "wegen"
+        },
+        {
+          "i": 3,
+          "text": "ward"
+        },
+        {
+          "i": 4,
+          "text": "die"
+        },
+        {
+          "i": 5,
+          "text": "Fabel"
+        },
+        {
+          "i": 6,
+          "text": "aufgeschrieben,"
+        },
+        {
+          "i": 7,
+          "text": "die"
+        },
+        {
+          "i": 8,
+          "text": "mit"
+        },
+        {
+          "i": 9,
+          "text": "Erdichtungen"
+        },
+        {
+          "i": 10,
+          "text": "die"
+        },
+        {
+          "i": 11,
+          "text": "Unschuld"
+        },
+        {
+          "i": 12,
+          "text": "unterdrücken."
+        }
+      ],
+      "alignment": {
+        "la": "s010",
+        "map": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ]
+      }
+    }
+  ]
+}

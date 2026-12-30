@@ -1,0 +1,2016 @@
+{
+  "id": "phaedrus-lupus-et-agnus",
+  "level": "novicius",
+  "sentences": [
+    {
+      "id": "s001",
+      "verses": [
+        1,
+        2
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 1,
+          "text": "Ad",
+          "textMacron": "Ad",
+          "norm": "ad",
+          "lemma": "ad",
+          "pos": "prep",
+          "morph": {
+            "gov": "acc"
+          },
+          "analysis": "Präposition mit Akkusativ: 'an, bei, zu'",
+          "dict": [
+            "zu, an, bei"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 1,
+          "text": "rivum",
+          "textMacron": "rivum",
+          "norm": "rivum",
+          "lemma": "rivus",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Akk. Sg. Masc. zu rivus (Bach)",
+          "dict": [
+            "Bach, Fluss"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 1,
+          "text": "eundem",
+          "textMacron": "eundem",
+          "norm": "eundem",
+          "lemma": "idem",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Akk. Sg. Masc. zu idem: 'derselbe', bezieht sich auf rivum",
+          "dict": [
+            "derselbe, derselbige"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 1,
+          "text": "lupus",
+          "textMacron": "lupus",
+          "norm": "lupus",
+          "lemma": "lupus",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu lupus (Wolf), Mitsubjekt zu venerant",
+          "dict": [
+            "Wolf"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 1,
+          "text": "et",
+          "textMacron": "et",
+          "norm": "et",
+          "lemma": "et",
+          "pos": "conj",
+          "morph": {},
+          "analysis": "Konjunktion 'und'",
+          "dict": [
+            "und"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 1,
+          "text": "agnus",
+          "textMacron": "agnus",
+          "norm": "agnus",
+          "lemma": "agnus",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu agnus (Lamm), Mitsubjekt zu venerant",
+          "dict": [
+            "Lamm"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 1,
+          "text": "venerant,",
+          "textMacron": "venerant,",
+          "norm": "venerant",
+          "lemma": "venio",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "pl",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Pl. Perf. Akt. zu venio (kommen): 'sie waren gekommen'",
+          "dict": [
+            "kommen, sich begeben"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "subj-verb"
+            },
+            {
+              "to": 5,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "v": 2,
+          "text": "siti",
+          "textMacron": "siti",
+          "norm": "siti",
+          "lemma": "sitis",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Abl. Sg. Fem. zu sitis (Durst); Ablativ der Ursache zu compulsi",
+          "dict": [
+            "Durst"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 2,
+          "text": "compulsi.",
+          "textMacron": "compulsi.",
+          "norm": "compulsi",
+          "lemma": "compello",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "pl",
+            "gender": "m",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu compello (treiben), Nom. Pl. Masc., bezieht sich auf lupus et agnus (nicht Ablativ!)",
+          "dict": [
+            "getrieben, gezwungen"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "adj-noun"
+            },
+            {
+              "to": 5,
+              "rel": "adj-noun"
+            }
+          ]
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s001"
+        ]
+      }
+    },
+    {
+      "id": "s002",
+      "verses": [
+        2,
+        3
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 2,
+          "text": "Superior",
+          "textMacron": "Superior",
+          "norm": "superior",
+          "lemma": "superus",
+          "pos": "adj",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. (Komparativ zu superus), prädikativ zu lupus: 'der Obere'",
+          "dict": [
+            "der Obere, der Höhere"
+          ],
+          "links": [
+            {
+              "to": 2,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 2,
+          "text": "stabat",
+          "textMacron": "stabat",
+          "norm": "stabat",
+          "lemma": "sto",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "imperf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Imperf. Akt. zu sto (stehen)",
+          "dict": [
+            "stehen"
+          ],
+          "links": [
+            {
+              "to": 2,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "v": 2,
+          "text": "lupus,",
+          "textMacron": "lupus,",
+          "norm": "lupus",
+          "lemma": "lupus",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu lupus (Wolf), Subjekt zu stabat",
+          "dict": [
+            "Wolf"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 3,
+          "text": "longeque",
+          "textMacron": "longeque",
+          "norm": "longeque",
+          "lemma": "longe",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'weit, bei weitem'; -que ist enklitisch = 'und'",
+          "dict": [
+            "weit, bei weitem"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 3,
+          "text": "inferior",
+          "textMacron": "inferior",
+          "norm": "inferior",
+          "lemma": "inferus",
+          "pos": "adj",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. (Komparativ zu inferus), prädikativ zu agnus: 'der Untere'",
+          "dict": [
+            "der Untere, der Niedrigere"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 3,
+          "text": "agnus.",
+          "textMacron": "agnus.",
+          "norm": "agnus",
+          "lemma": "agnus",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu agnus (Lamm)",
+          "dict": [
+            "Lamm"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s002"
+        ]
+      }
+    },
+    {
+      "id": "s003",
+      "verses": [
+        3,
+        4
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 3,
+          "text": "Tunc",
+          "textMacron": "Tunc",
+          "norm": "tunc",
+          "lemma": "tunc",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'dann, zu dieser Zeit'",
+          "dict": [
+            "dann, damals"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 3,
+          "text": "fauce",
+          "textMacron": "fauce",
+          "norm": "fauce",
+          "lemma": "fauces",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Abl. Sg. Fem. zu fauces (Rachen); dichterischer Singular, nur abl. belegt",
+          "dict": [
+            "Rachen, Schlund"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 3,
+          "text": "improba",
+          "textMacron": "improba",
+          "norm": "improba",
+          "lemma": "improbus",
+          "pos": "adj",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Abl. Sg. Fem. zu improbus (böse), bestätigt fauce",
+          "dict": [
+            "böse, scheusslich"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 4,
+          "text": "latro",
+          "textMacron": "latro",
+          "norm": "latro",
+          "lemma": "latro",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu latro (Räuber), Subjekt zu intulit",
+          "dict": [
+            "Räuber, Bandit"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 4,
+          "text": "incitatus",
+          "textMacron": "incitatus",
+          "norm": "incitatus",
+          "lemma": "incito",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu incito (angereizen), Nom. Sg. Masc. zu latro",
+          "dict": [
+            "angereizt, aufgehetzt"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 4,
+          "text": "iurgii",
+          "textMacron": "iurgii",
+          "norm": "iurgii",
+          "lemma": "iurgium",
+          "pos": "noun",
+          "morph": {
+            "case": "gen",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Gen. Sg. Neut. zu iurgium (Streit), hängt an causam",
+          "dict": [
+            "Streit, Zank"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 4,
+          "text": "causam",
+          "textMacron": "causam",
+          "norm": "causam",
+          "lemma": "causa",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu causa (Ursache), Objekt zu intulit",
+          "dict": [
+            "Ursache, Anlass, Grund"
+          ],
+          "links": []
+        },
+        {
+          "i": 7,
+          "v": 4,
+          "text": "intulit.",
+          "textMacron": "intulit.",
+          "norm": "intulit",
+          "lemma": "infero",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu infero (eintragen): 'causam intulit' = Anlass geben",
+          "dict": [
+            "eintragen, erteilen"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "subj-verb"
+            }
+          ]
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s003"
+        ]
+      }
+    },
+    {
+      "id": "s004",
+      "verses": [
+        5,
+        6
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 5,
+          "text": "Cur,",
+          "textMacron": "Cur,",
+          "norm": "cur",
+          "lemma": "cur",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Frages Adv. 'warum'",
+          "dict": [
+            "warum"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 5,
+          "text": "inquit,",
+          "textMacron": "inquit,",
+          "norm": "inquit",
+          "lemma": "inquam",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. zu inquam (defektives Verb): 'sagte'",
+          "dict": [
+            "sagte"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 5,
+          "text": "turbulentam",
+          "textMacron": "turbulentam",
+          "norm": "turbulentam",
+          "lemma": "turbulentus",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu turbulentus (unruhig, trübe), bestätigt aquam",
+          "dict": [
+            "unruhig, trübe"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 5,
+          "text": "fecisti",
+          "textMacron": "fecisti",
+          "norm": "fecisti",
+          "lemma": "facio",
+          "pos": "verb",
+          "morph": {
+            "person": 2,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "2. Pers. Sg. Perf. Akt. zu facio (machen)",
+          "dict": [
+            "machen, tun"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 5,
+          "text": "mihi",
+          "textMacron": "mihi",
+          "norm": "mihi",
+          "lemma": "ego",
+          "pos": "pronoun",
+          "morph": {
+            "case": "dat",
+            "number": "sg"
+          },
+          "analysis": "Dat. Sg. zu ego: 'mir' (Dativ des Vorteils)",
+          "dict": [
+            "mir"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 6,
+          "text": "aquam",
+          "textMacron": "aquam",
+          "norm": "aquam",
+          "lemma": "aqua",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu aqua (Wasser), Objekt zu fecisti",
+          "dict": [
+            "Wasser"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 6,
+          "text": "bibenti?",
+          "textMacron": "bibenti?",
+          "norm": "bibenti",
+          "lemma": "bibo",
+          "pos": "participle",
+          "morph": {
+            "case": "dat",
+            "number": "sg",
+            "gender": "m",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Partizip Präsens Akt. zu bibo (trinken), Dat. Sg., bezieht sich auf mihi (der Wolf): 'während ich trank'",
+          "dict": [
+            "trinkend"
+          ],
+          "links": [
+            {
+              "to": 4,
+              "rel": "adj-noun"
+            }
+          ]
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s004"
+        ]
+      }
+    },
+    {
+      "id": "s005",
+      "verses": [
+        6,
+        7
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 6,
+          "text": "Laniger",
+          "textMacron": "Laniger",
+          "norm": "laniger",
+          "lemma": "laniger",
+          "pos": "adj",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu laniger (wolle tragend), substantiviert: 'das Lamm' (dichterisch statt ovis)",
+          "dict": [
+            "das Lamm (wörtlich: Wollträger)"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 6,
+          "text": "contra",
+          "textMacron": "contra",
+          "norm": "contra",
+          "lemma": "contra",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'gegenüber, als Erwiderung' (kein Präpositionsgebrauch mit Akkusativ)",
+          "dict": [
+            "gegenüber, als Gegenrede"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 6,
+          "text": "timens:",
+          "textMacron": "timens:",
+          "norm": "timens",
+          "lemma": "timeo",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Partizip Präsens Akt. zu timeo (fürchten), Nom. Sg. Masc. zu laniger: momentaner Zustand, nicht timidus",
+          "dict": [
+            "ängstlich, furchtsam"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 7,
+          "text": "\"Qui",
+          "textMacron": "\"Qui",
+          "norm": "qui",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. (substantivisch, interrogativ): 'was', Objekt zu facere",
+          "dict": [
+            "was"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 7,
+          "text": "possum,",
+          "textMacron": "possum,",
+          "norm": "possum",
+          "lemma": "possum",
+          "pos": "verb",
+          "morph": {
+            "person": 1,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "1. Pers. Sg. Präs. Akt. zu possum (können); Subjekt ego ist unausgesprochen",
+          "dict": [
+            "können"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 7,
+          "text": "quaeso,",
+          "textMacron": "quaeso,",
+          "norm": "quaeso",
+          "lemma": "quaeso",
+          "pos": "verb",
+          "morph": {
+            "person": 1,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "1. Pers. Sg. Präs. (defektives Verb, = rogo): 'ich bitte'",
+          "dict": [
+            "ich bitte"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 7,
+          "text": "facere,",
+          "textMacron": "facere,",
+          "norm": "facere",
+          "lemma": "facio",
+          "pos": "verb",
+          "morph": {
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Präs. Akt. Infinitiv zu facio (tun), hängt an possum",
+          "dict": [
+            "tun, machen"
+          ],
+          "links": []
+        },
+        {
+          "i": 7,
+          "v": 7,
+          "text": "quod",
+          "textMacron": "quod",
+          "norm": "quod",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. (relativ, substantivisch): 'was', Objekt zu queror",
+          "dict": [
+            "was"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 7,
+          "text": "quereris,",
+          "textMacron": "quereris,",
+          "norm": "quereris",
+          "lemma": "queror",
+          "pos": "verb",
+          "morph": {
+            "person": 2,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "dep"
+          },
+          "analysis": "2. Pers. Sg. Präs. deponens zu queror: 'du klagst, wirfst vor'",
+          "dict": [
+            "sich beklagen, vorwerfen"
+          ],
+          "links": []
+        },
+        {
+          "i": 9,
+          "v": 7,
+          "text": "lupe?\"",
+          "textMacron": "lupe?\"",
+          "norm": "lupe",
+          "lemma": "lupus",
+          "pos": "noun",
+          "morph": {
+            "case": "voc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Vok. Sg. Masc. zu lupus: 'o Wolf'",
+          "dict": [
+            "o Wolf"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s005"
+        ]
+      }
+    },
+    {
+      "id": "s006",
+      "verses": [
+        8
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 8,
+          "text": "A",
+          "textMacron": "A",
+          "norm": "a",
+          "lemma": "ab",
+          "pos": "prep",
+          "morph": {
+            "gov": "abl"
+          },
+          "analysis": "Präposition a/ab mit Ablativ: 'von'",
+          "dict": [
+            "von"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 8,
+          "text": "te",
+          "textMacron": "te",
+          "norm": "te",
+          "lemma": "ego",
+          "pos": "pronoun",
+          "morph": {
+            "case": "abl",
+            "number": "sg"
+          },
+          "analysis": "Abl. Sg. zu ego: 'von dir'",
+          "dict": [
+            "du (Abl.: von dir)"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 8,
+          "text": "decurrit",
+          "textMacron": "decurrit",
+          "norm": "decurrit",
+          "lemma": "decurro",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. Akt. zu decurro (herablaufen)",
+          "dict": [
+            "herablaufen, herabfließen"
+          ],
+          "links": [
+            {
+              "to": 6,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 8,
+          "text": "ad",
+          "textMacron": "ad",
+          "norm": "ad",
+          "lemma": "ad",
+          "pos": "prep",
+          "morph": {
+            "gov": "acc"
+          },
+          "analysis": "Präposition mit Akkusativ: 'zu, an'",
+          "dict": [
+            "zu, an"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "v": 8,
+          "text": "meos",
+          "textMacron": "meos",
+          "norm": "meos",
+          "lemma": "meus",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu meus (meine), bestätigt haustus",
+          "dict": [
+            "meine"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 8,
+          "text": "haustus",
+          "textMacron": "haustus",
+          "norm": "haustus",
+          "lemma": "haustus",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu haustus (4. Dekl.), Objekt zu ad; Plural wegen wiederholter Trinkszüge",
+          "dict": [
+            "Trinkstelle, Schluck"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 8,
+          "text": "liquor.",
+          "textMacron": "liquor.",
+          "norm": "liquor",
+          "lemma": "liquor",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu liquor (Flüssigkeit, Trank), Subjekt zu decurrit; poetisch für aqua",
+          "dict": [
+            "Flüssigkeit, Trank (poet. Wasser)"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s006"
+        ]
+      }
+    },
+    {
+      "id": "s007",
+      "verses": [
+        9,
+        10
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 9,
+          "text": "Repulsus",
+          "textMacron": "Repulsus",
+          "norm": "repulsus",
+          "lemma": "repello",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu repello (zurückweisen), Nom. Sg. Masc. zu ille",
+          "dict": [
+            "abgewiesen, zurückgewiesen"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 9,
+          "text": "ille",
+          "textMacron": "ille",
+          "norm": "ille",
+          "lemma": "ille",
+          "pos": "pronoun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu ille: 'er' (der Wolf)",
+          "dict": [
+            "er"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 9,
+          "text": "veritatis",
+          "textMacron": "veritatis",
+          "norm": "veritatis",
+          "lemma": "veritas",
+          "pos": "noun",
+          "morph": {
+            "case": "gen",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Gen. Sg. Fem. zu veritas (Wahrheit), hängt an viribus",
+          "dict": [
+            "Wahrheit"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 9,
+          "text": "viribus:",
+          "textMacron": "viribus:",
+          "norm": "viribus",
+          "lemma": "vis",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "pl",
+            "gender": "f"
+          },
+          "analysis": "Abl. Pl. Fem. zu vis (Kraft); Ablativ der Ursache zu repulsus: 'durch die Macht der Wahrheit'",
+          "dict": [
+            "Kraft, Gewalt"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 10,
+          "text": "\"Ante",
+          "textMacron": "\"Ante",
+          "norm": "ante",
+          "lemma": "ante",
+          "pos": "prep",
+          "morph": {
+            "gov": "acc"
+          },
+          "analysis": "Präposition mit Akkusativ: 'vor'",
+          "dict": [
+            "vor"
+          ],
+          "links": [
+            {
+              "to": 7,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 10,
+          "text": "hos",
+          "textMacron": "hos",
+          "norm": "hos",
+          "lemma": "hic",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu hic, bestätigt menses",
+          "dict": [
+            "diesen"
+          ],
+          "links": [
+            {
+              "to": 7,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "v": 10,
+          "text": "sex",
+          "textMacron": "sex",
+          "norm": "sex",
+          "lemma": "sex",
+          "pos": "numeral",
+          "morph": {},
+          "analysis": "Numeral 'sechs' (undeklinabel), zu menses",
+          "dict": [
+            "sechs"
+          ],
+          "links": [
+            {
+              "to": 7,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "v": 10,
+          "text": "menses",
+          "textMacron": "menses",
+          "norm": "menses",
+          "lemma": "mensis",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu mensis (Monat), Objekt zu ante",
+          "dict": [
+            "Monat"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 10,
+          "text": "male",
+          "textMacron": "male",
+          "norm": "male",
+          "lemma": "male",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'übel, schlecht' (zu dixisti: 'du hast übel von mir gesprochen')",
+          "dict": [
+            "übel, schlecht"
+          ],
+          "links": []
+        },
+        {
+          "i": 9,
+          "v": 10,
+          "text": "ait,",
+          "textMacron": "ait,",
+          "norm": "ait",
+          "lemma": "aio",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. zu aio (defektives Verb): 'er sprach'",
+          "dict": [
+            "sagte"
+          ],
+          "links": []
+        },
+        {
+          "i": 10,
+          "v": 10,
+          "text": "dixisti,",
+          "textMacron": "dixisti,",
+          "norm": "dixisti",
+          "lemma": "dico",
+          "pos": "verb",
+          "morph": {
+            "person": 2,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "2. Pers. Sg. Perf. Akt. zu dico (sagen)",
+          "dict": [
+            "sagen"
+          ],
+          "links": []
+        },
+        {
+          "i": 11,
+          "v": 10,
+          "text": "mihi.\"",
+          "textMacron": "mihi.\"",
+          "norm": "mihi",
+          "lemma": "ego",
+          "pos": "pronoun",
+          "morph": {
+            "case": "dat",
+            "number": "sg"
+          },
+          "analysis": "Dat. Sg. zu ego: 'mir'",
+          "dict": [
+            "mir"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s007"
+        ]
+      }
+    },
+    {
+      "id": "s008",
+      "verses": [
+        11
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 11,
+          "text": "Respondit",
+          "textMacron": "Respondit",
+          "norm": "respondit",
+          "lemma": "respondeo",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu respondeo (antworten)",
+          "dict": [
+            "antworten"
+          ],
+          "links": [
+            {
+              "to": 1,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 11,
+          "text": "agnus:",
+          "textMacron": "agnus:",
+          "norm": "agnus",
+          "lemma": "agnus",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu agnus (Lamm), Subjekt zu respondit",
+          "dict": [
+            "Lamm"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 11,
+          "text": "\"Equidem",
+          "textMacron": "\"Equidem",
+          "norm": "equidem",
+          "lemma": "equidem",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Partikel 'freilich, wahrhaftig'; mit 1. Pers. betont: 'ich selbst'",
+          "dict": [
+            "freilich, ich selbst"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 11,
+          "text": "natus",
+          "textMacron": "natus",
+          "norm": "natus",
+          "lemma": "nascor",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "perf",
+            "voice": "dep"
+          },
+          "analysis": "Partizip Perf. deponens zu nascor (geboren werden), Nom. Sg. Masc. (subjektivisch zu eram)",
+          "dict": [
+            "geboren"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 11,
+          "text": "non",
+          "textMacron": "non",
+          "norm": "non",
+          "lemma": "non",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'nicht'",
+          "dict": [
+            "nicht"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 11,
+          "text": "eram.\"",
+          "textMacron": "eram.\"",
+          "norm": "eram",
+          "lemma": "sum",
+          "pos": "verb",
+          "morph": {
+            "person": 1,
+            "number": "sg",
+            "tense": "imperf",
+            "voice": "act"
+          },
+          "analysis": "1. Pers. Sg. Imperf. Akt. zu sum (sein)",
+          "dict": [
+            "sein"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s008"
+        ]
+      }
+    },
+    {
+      "id": "s009",
+      "verses": [
+        12,
+        13
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 12,
+          "text": "\"Pater",
+          "textMacron": "\"Pater",
+          "norm": "pater",
+          "lemma": "pater",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu pater (Vater), Subjekt zu dixit",
+          "dict": [
+            "Vater"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 12,
+          "text": "hercle",
+          "textMacron": "hercle",
+          "norm": "hercle",
+          "lemma": "hercle",
+          "pos": "interj",
+          "morph": {},
+          "analysis": "Interjektion 'bei Herkules!' (Ausruf)",
+          "dict": [
+            "bei Herkules!"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 12,
+          "text": "tuus\",",
+          "textMacron": "tuus\",",
+          "norm": "tuus",
+          "lemma": "tuus",
+          "pos": "adj",
+          "morph": {
+            "case": "gen",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Gen. Sg. Masc. zu tuus (dein), hängt an pater",
+          "dict": [
+            "dein"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 12,
+          "text": "ille",
+          "textMacron": "ille",
+          "norm": "ille",
+          "lemma": "ille",
+          "pos": "pronoun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu ille: 'er' (der Wolf), Subjekt von inquit und lacerat",
+          "dict": [
+            "er"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 12,
+          "text": "inquit,",
+          "textMacron": "inquit,",
+          "norm": "inquit",
+          "lemma": "inquam",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. zu inquam (defektiv): 'sagte'",
+          "dict": [
+            "sagte"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 12,
+          "text": "\"male",
+          "textMacron": "\"male",
+          "norm": "male",
+          "lemma": "male",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'übel' (zu dixit: 'tat Unrecht')",
+          "dict": [
+            "übel, schlecht"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 12,
+          "text": "dixit",
+          "textMacron": "dixit",
+          "norm": "dixit",
+          "lemma": "dico",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu dico; male dixit = 'tat Unrecht, sprach übel von mir'",
+          "dict": [
+            "sagen; male dixit: Unrecht tun"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "v": 12,
+          "text": "mihi\";",
+          "textMacron": "mihi\";",
+          "norm": "mihi",
+          "lemma": "ego",
+          "pos": "pronoun",
+          "morph": {
+            "case": "dat",
+            "number": "sg"
+          },
+          "analysis": "Dat. Sg. zu ego: 'mir'",
+          "dict": [
+            "mir"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 13,
+          "text": "atque",
+          "textMacron": "atque",
+          "norm": "atque",
+          "lemma": "atque",
+          "pos": "conj",
+          "morph": {},
+          "analysis": "Konjunktion 'und, und so'",
+          "dict": [
+            "und, und so"
+          ],
+          "links": []
+        },
+        {
+          "i": 9,
+          "v": 13,
+          "text": "ita",
+          "textMacron": "ita",
+          "norm": "ita",
+          "lemma": "ita",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'so, auf diese Weise'",
+          "dict": [
+            "so"
+          ],
+          "links": []
+        },
+        {
+          "i": 10,
+          "v": 13,
+          "text": "correptum",
+          "textMacron": "correptum",
+          "norm": "correptum",
+          "lemma": "corripio",
+          "pos": "participle",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu corripio (ergreifen), Akk. Sg. Masc. (objektivisch zu lacerat)",
+          "dict": [
+            "ergreifend, packend"
+          ],
+          "links": []
+        },
+        {
+          "i": 11,
+          "v": 13,
+          "text": "lacerat",
+          "textMacron": "lacerat",
+          "norm": "lacerat",
+          "lemma": "lacero",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. Akt. zu lacero (zerreißen): hier 'tötete'",
+          "dict": [
+            "zerreißen, töten"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 12,
+          "v": 13,
+          "text": "iniusta",
+          "textMacron": "iniusta",
+          "norm": "iniusta",
+          "lemma": "iniustus",
+          "pos": "adj",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Abl. Sg. Fem. zu iniustus (unrecht), bestätigt nece",
+          "dict": [
+            "unrecht, ungerecht"
+          ],
+          "links": [
+            {
+              "to": 13,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "v": 13,
+          "text": "nece.",
+          "textMacron": "nece.",
+          "norm": "nece",
+          "lemma": "nex",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Abl. Sg. Fem. zu nex (Tod); Ablativ der Ursache/Mittel zu lacerat",
+          "dict": [
+            "Tod"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s009a",
+          "de-s009b"
+        ]
+      }
+    },
+    {
+      "id": "s010",
+      "verses": [
+        14,
+        15
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 14,
+          "text": "Haec",
+          "textMacron": "Haec",
+          "norm": "haec",
+          "lemma": "hic",
+          "pos": "pronoun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Nom. Sg. Fem. zu hic, haec, hoc (Form neben hae), bestätigt fabula: 'diese'",
+          "dict": [
+            "diese"
+          ],
+          "links": [
+            {
+              "to": 6,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "v": 14,
+          "text": "propter",
+          "textMacron": "propter",
+          "norm": "propter",
+          "lemma": "propter",
+          "pos": "prep",
+          "morph": {
+            "gov": "acc"
+          },
+          "analysis": "Präposition mit Akkusativ: 'wegen, aufgrund'",
+          "dict": [
+            "wegen, aufgrund"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "v": 14,
+          "text": "illos",
+          "textMacron": "illos",
+          "norm": "illos",
+          "lemma": "ille",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu ille: 'jene', bestätigt homines",
+          "dict": [
+            "jene"
+          ],
+          "links": [
+            {
+              "to": 5,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "v": 14,
+          "text": "scripta",
+          "textMacron": "scripta",
+          "norm": "scripta",
+          "lemma": "scribo",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu scribo (schreiben), Nom. Sg. Fem. zu fabula",
+          "dict": [
+            "aufgeschrieben"
+          ],
+          "links": [
+            {
+              "to": 6,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "v": 14,
+          "text": "est",
+          "textMacron": "est",
+          "norm": "est",
+          "lemma": "sum",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. zu sum; mit scripta Perfekt Passiv: 'wurde aufgeschrieben'",
+          "dict": [
+            "sein"
+          ],
+          "links": [
+            {
+              "to": 6,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "v": 14,
+          "text": "homines",
+          "textMacron": "homines",
+          "norm": "homines",
+          "lemma": "homo",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu homo (Mensch), Objekt zu propter",
+          "dict": [
+            "Mensch"
+          ],
+          "links": []
+        },
+        {
+          "i": 6,
+          "v": 14,
+          "text": "fabula,",
+          "textMacron": "fabula,",
+          "norm": "fabula",
+          "lemma": "fabula",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Nom. Sg. Fem. zu fabula (Fabel), Subjekt zu scripta est",
+          "dict": [
+            "Fabel, Erzählung"
+          ],
+          "links": []
+        },
+        {
+          "i": 7,
+          "v": 15,
+          "text": "qui",
+          "textMacron": "qui",
+          "norm": "qui",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "nom",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Nom. Pl. Masc. (Relativpronomen): 'die', Subjekt zu opprimunt, bezieht sich auf homines",
+          "dict": [
+            "die"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 15,
+          "text": "fictis",
+          "textMacron": "fictis",
+          "norm": "fictis",
+          "lemma": "fingo",
+          "pos": "participle",
+          "morph": {
+            "case": "abl",
+            "number": "pl",
+            "gender": "f",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu fingo (erfinden), Abl. Pl. Fem. zu causis: 'erfundene'",
+          "dict": [
+            "erfunden, vorgetäuscht"
+          ],
+          "links": [
+            {
+              "to": 9,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "v": 15,
+          "text": "causis",
+          "textMacron": "causis",
+          "norm": "causis",
+          "lemma": "causa",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "pl",
+            "gender": "f"
+          },
+          "analysis": "Abl. Pl. Fem. zu causa (Grund, Vorwand); Ablativ des Mittels zu opprimunt",
+          "dict": [
+            "Grund, Vorwand"
+          ],
+          "links": []
+        },
+        {
+          "i": 10,
+          "v": 15,
+          "text": "innocentes",
+          "textMacron": "innocentes",
+          "norm": "innocentes",
+          "lemma": "innocens",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "pl",
+            "gender": "m"
+          },
+          "analysis": "Akk. Pl. Masc. zu innocens (unschuldig), substantiviert: 'die Unschuldigen', Objekt zu opprimunt",
+          "dict": [
+            "Unschuldige"
+          ],
+          "links": []
+        },
+        {
+          "i": 11,
+          "v": 15,
+          "text": "opprimunt.",
+          "textMacron": "opprimunt.",
+          "norm": "opprimunt",
+          "lemma": "opprimo",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "pl",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Pl. Präs. Akt. zu opprimo (niederdrücken)",
+          "dict": [
+            "unterdrücken, niederdrücken"
+          ],
+          "links": [
+            {
+              "to": 7,
+              "rel": "subj-verb"
+            }
+          ]
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s010"
+        ]
+      }
+    }
+  ]
+}

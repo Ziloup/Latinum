@@ -1,0 +1,60 @@
+{
+  "id": "phaedrus-lupus-et-agnus",
+  "title": "Phaedrus: Lupus et agnus",
+  "titleDe": "Der Wolf und das Lamm",
+  "author": "Gaius Iulius Phaedrus",
+  "level": "novicius",
+  "levelLabelDe": "Anfänger",
+  "reference": "Fabulae Aesopiae, Liber I, Fabula 1 (15 Verse, 10 Sätze)",
+  "files": {
+    "latin": "latin.json",
+    "de": "de.json",
+    "dictionary": "dictionary.json"
+  },
+  "sources": [
+    {
+      "role": "latin",
+      "title": "Phaedri Aug. liberti Fabularum Aesopiarum libri V, ed. L. Mueller",
+      "publisher": "B. G. Teubner, Leipzig 1876",
+      "license": "public domain",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0118:book=1:poem=1"
+    },
+    {
+      "role": "de",
+      "title": "Phaeders Aesopische Fabeln, deutsch und in reimfreien Jamben übersetzt von J. G. Gericke, 2. Aufl. (Fabel 1: 'Das Lamm und der Wolf')",
+      "publisher": "Johann Friedrich Korn der Ältere, Breslau 1788",
+      "license": "public domain",
+      "url": "https://archive.org/details/10242436bsb",
+      "notes": "Fraktur-OCR bereinigt gegen den Scan (archive.org leaf 15) und eine zweite OCR; Original-Schreibweise weitgehend beibehalten. Metrische Übersetzung: Satz- und Phrasenalignment, kein Wort-für-Wort-Anspruch."
+    },
+    {
+      "role": "reference",
+      "title": "The Fables of Phædrus, prose trans. H. T. Riley, metrical trans. C. Smart",
+      "publisher": "Project Gutenberg #25512",
+      "license": "public domain",
+      "url": "https://www.gutenberg.org/ebooks/25512",
+      "notes": "Nur zur Verifikation der Sinnesfassung."
+    },
+    {
+      "role": "reference",
+      "title": "Ausgewählte Fabeln des Phädrus, erklärt von F. E. Raschig",
+      "publisher": "Weidmann, Leipzig 1853",
+      "license": "public domain",
+      "url": "https://archive.org/details/ausgewhltefabel01phaegoog",
+      "notes": "Erläuterungen zu laniger, fauce, haustus, liquor, viribus, timens."
+    }
+  ],
+  "curation": {
+    "method": "handcurated",
+    "readingUnit": "grammatical sentence; token.v = verse number (1-15, Mueller) for later meter features",
+    "macrons": "deferred: textMacron = text for now; toggle stays wired",
+    "notes": [
+      "Perseus capitalizes the first word of each printed verse; capitals normalized to sentence boundaries.",
+      "Text follows Mueller: 'male dixit' (Raschig reads 'maledixit').",
+      "siti compulsi: siti = abl. sg. of sitis (cause), compulsi = nom. pl. participle agreeing with lupus et agnus (compulsi cannot be ablative).",
+      "haec (s010) = nom. sg. fem. of hic (variant of hae), agrees with fabula.",
+      "Gericke has 11 German sentences for the 10 Latin sentences (s009 -> de-s009a + de-s009b).",
+      "Dictionary glosses compiled by the curator based on standard school dictionaries (Georges, Lewis & Short); not a direct extraction."
+    ]
+  }
+}

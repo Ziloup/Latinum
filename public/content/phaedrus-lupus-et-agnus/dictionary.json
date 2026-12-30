@@ -1,0 +1,365 @@
+{
+  "lemmaCount": 72,
+  "lemmas": {
+    "ad": {
+      "pos": "prep",
+      "forms": "ad (+ Akk.)",
+      "gloss": "an, bei, zu, bis"
+    },
+    "ab": {
+      "pos": "prep",
+      "forms": "ab / a (+ Abl.); a vor Konsonanten, ab vor Vokal und h",
+      "gloss": "von, seit, aus"
+    },
+    "agnus": {
+      "pos": "noun",
+      "forms": "agnus, -i, m. (2. Dekl.)",
+      "gloss": "Lamm"
+    },
+    "aqua": {
+      "pos": "noun",
+      "forms": "aqua, -ae, f. (1. Dekl.)",
+      "gloss": "Wasser"
+    },
+    "atque": {
+      "pos": "conj",
+      "forms": "atque",
+      "gloss": "und, und so"
+    },
+    "bibo": {
+      "pos": "verb",
+      "forms": "bibo, bibere, bibi, bibitum (3. Konj.)",
+      "gloss": "trinken"
+    },
+    "causa": {
+      "pos": "noun",
+      "forms": "causa, -ae, f. (1. Dekl.)",
+      "gloss": "Grund, Ursache, Anlass, Vorwand"
+    },
+    "compello": {
+      "pos": "verb",
+      "forms": "compello, compellere, compuli, compulsum (3. Konj.)",
+      "gloss": "treiben, zwingen"
+    },
+    "corripio": {
+      "pos": "verb",
+      "forms": "corripio, corripere, corripui, correptum (3. Konj., Mischkonj.)",
+      "gloss": "ergreifen, packen"
+    },
+    "cur": {
+      "pos": "adv",
+      "forms": "cur",
+      "gloss": "warum"
+    },
+    "decurro": {
+      "pos": "verb",
+      "forms": "decurro, decurrere, decucurri, decursum (3. Konj.)",
+      "gloss": "herablaufen, herabfließen"
+    },
+    "dico": {
+      "pos": "verb",
+      "forms": "dico, dicere, dixi, dictum (3. Konj.)",
+      "gloss": "sagen; male dixisti/dixit: übel von jemandem sprechen / Unrecht tun"
+    },
+    "ego": {
+      "pos": "pronoun",
+      "forms": "ego, mei, mihi, me, me / nos, nostri, nobis, nos, nobis",
+      "gloss": "ich; Akk./Abl. te = dich/mich/von dir"
+    },
+    "equidem": {
+      "pos": "adv",
+      "forms": "equidem",
+      "gloss": "freilich, wahrhaftig; mit 1. Pers. betont 'ich selbst'"
+    },
+    "et": {
+      "pos": "conj",
+      "forms": "et",
+      "gloss": "und, auch"
+    },
+    "fauces": {
+      "pos": "noun",
+      "forms": "fauces, faucium, f. (Pl.; Sg. faucis nur poet. im Abl.)",
+      "gloss": "Rachen, Schlund, Maul"
+    },
+    "facio": {
+      "pos": "verb",
+      "forms": "facio, facere, feci, factum (Mischkonj.)",
+      "gloss": "machen, tun"
+    },
+    "fingo": {
+      "pos": "verb",
+      "forms": "fingo, fingere, finxi, fictum (3. Konj.)",
+      "gloss": "formen, erfinden, vortäuschen"
+    },
+    "fabula": {
+      "pos": "noun",
+      "forms": "fabula, -ae, f. (1. Dekl.)",
+      "gloss": "Fabel, Erzählung, Geschichte"
+    },
+    "hercle": {
+      "pos": "interj",
+      "forms": "hercle",
+      "gloss": "bei Herkules! (Ausruf)"
+    },
+    "hic": {
+      "pos": "pronoun",
+      "forms": "hic, haec, hoc; Gen. huius, Dat. huic; Nom. Sg. Fem. auch hae",
+      "gloss": "dieser, diese, dieses"
+    },
+    "ille": {
+      "pos": "pronoun",
+      "forms": "ille, illa, illud; Gen.illius, Dat. illi",
+      "gloss": "jener, jene, jenes; substantivisch 'er, sie, es'"
+    },
+    "improbus": {
+      "pos": "adj",
+      "forms": "improbus, -a, -um (A-Dekl.)",
+      "gloss": "böse, scheusslich, unvergleichlich"
+    },
+    "incito": {
+      "pos": "verb",
+      "forms": "incito, incitare, incitavi, incitatum (1. Konj.)",
+      "gloss": "angereizt, aufhetzen"
+    },
+    "infero": {
+      "pos": "verb",
+      "forms": "infero, inferre, intuli, illatum (unregelm.)",
+      "gloss": "eintragen, bringen; causam inferre = Anlass geben"
+    },
+    "inferus": {
+      "pos": "adj",
+      "forms": "inferus, -a, -um; Komparativ inferior, inferius",
+      "gloss": "unter, unten liegend; Komparativ 'der Untere'"
+    },
+    "iniustus": {
+      "pos": "adj",
+      "forms": "iniustus, -a, -um (A-Dekl.)",
+      "gloss": "unrecht, ungerecht"
+    },
+    "innocens": {
+      "pos": "adj",
+      "forms": "innocens, innocentis (3. Dekl. Adj., Gen. Sg. -is)",
+      "gloss": "unschuldig"
+    },
+    "inquam": {
+      "pos": "verb",
+      "forms": "inquam, invis/inquis, inquit (defektiv)",
+      "gloss": "sagen"
+    },
+    "ita": {
+      "pos": "adv",
+      "forms": "ita",
+      "gloss": "so, auf diese Weise"
+    },
+    "ante": {
+      "pos": "prep",
+      "forms": "ante (+ Akk.)",
+      "gloss": "vor, vorher, früher als"
+    },
+    "iurgium": {
+      "pos": "noun",
+      "forms": "iurgium, -i, n. (2. Dekl.)",
+      "gloss": "Streit, Zank"
+    },
+    "latro": {
+      "pos": "noun",
+      "forms": "latro, latronis, m. (3. Dekl.)",
+      "gloss": "Räuber, Bandit, Raubritter"
+    },
+    "lupus": {
+      "pos": "noun",
+      "forms": "lupus, -i, m. (2. Dekl.); Vok. lupe",
+      "gloss": "Wolf"
+    },
+    "laniger": {
+      "pos": "adj",
+      "forms": "laniger, -era, -erum (A-Dekl., zu lana)",
+      "gloss": "wolle tragend; substantiviert 'das Lamm' (poet. statt ovis)"
+    },
+    "lacero": {
+      "pos": "verb",
+      "forms": "lacero, lacerare, laceravi, laceratum (1. Konj.)",
+      "gloss": "zerreißen, zerfetzen; hier töten"
+    },
+    "longe": {
+      "pos": "adv",
+      "forms": "longe",
+      "gloss": "weit, bei weitem"
+    },
+    "liquor": {
+      "pos": "noun",
+      "forms": "liquor, liquoris, m. (3. Dekl.)",
+      "gloss": "Flüssigkeit, Trank; poetisch für aqua (Wasser)"
+    },
+    "male": {
+      "pos": "adv",
+      "forms": "male",
+      "gloss": "übel, schlecht; male dicere = übel von jemandem sprechen"
+    },
+    "meus": {
+      "pos": "adj",
+      "forms": "meus, -a, -um (A-Dekl.)",
+      "gloss": "mein, meine, mein"
+    },
+    "mensis": {
+      "pos": "noun",
+      "forms": "mensis, mensis, m. (3. Dekl.)",
+      "gloss": "Monat"
+    },
+    "nex": {
+      "pos": "noun",
+      "forms": "nex, necis, f. (3. Dekl.)",
+      "gloss": "Tod, Todesfall"
+    },
+    "non": {
+      "pos": "adv",
+      "forms": "non",
+      "gloss": "nicht"
+    },
+    "opprimo": {
+      "pos": "verb",
+      "forms": "opprimo, opprimere, oppressi, oppressum (3. Konj.)",
+      "gloss": "niederdrücken, unterdrücken, überfallen"
+    },
+    "pater": {
+      "pos": "noun",
+      "forms": "pater, patris, m. (3. Dekl.)",
+      "gloss": "Vater"
+    },
+    "possum": {
+      "pos": "verb",
+      "forms": "possum, posse, potui (unregelm.)",
+      "gloss": "können"
+    },
+    "propter": {
+      "pos": "prep",
+      "forms": "propter (+ Akk.)",
+      "gloss": "wegen, aufgrund, nahe bei"
+    },
+    "qui": {
+      "pos": "pronoun",
+      "forms": "qui, quae, quod (Relativ-/Interrogativpronomen)",
+      "gloss": "der, die, das (relativ); wer, was (interrogativ); substantivisch neut. 'was'"
+    },
+    "quaeso": {
+      "pos": "verb",
+      "forms": "quaeso (defektiv, = rogo)",
+      "gloss": "ich bitte, bitte dich"
+    },
+    "queror": {
+      "pos": "verb",
+      "forms": "queror, queri, questus sum (3. Konj. deponens)",
+      "gloss": "sich beklagen, sich beschweren über, vorwerfen"
+    },
+    "repello": {
+      "pos": "verb",
+      "forms": "repello, repellere, reppuli, repulsum (3. Konj.)",
+      "gloss": "zurücktreiben, abweisen, zurückweisen"
+    },
+    "respondeo": {
+      "pos": "verb",
+      "forms": "respondeo, respondere, respondi, responsum (2. Konj.)",
+      "gloss": "antworten, sich verteidigen"
+    },
+    "rivus": {
+      "pos": "noun",
+      "forms": "rivus, -i, m. (2. Dekl.)",
+      "gloss": "Bach, Rinnsal, Fluss"
+    },
+    "scribo": {
+      "pos": "verb",
+      "forms": "scribo, scribere, scripsi, scriptum (3. Konj.)",
+      "gloss": "schreiben"
+    },
+    "sex": {
+      "pos": "numeral",
+      "forms": "sex (undeklinabel)",
+      "gloss": "sechs"
+    },
+    "sitis": {
+      "pos": "noun",
+      "forms": "sitis, sitis, f. (3. Dekl., i-Stamm)",
+      "gloss": "Durst"
+    },
+    "sto": {
+      "pos": "verb",
+      "forms": "sto, stare, steti, statum (1. Konj.)",
+      "gloss": "stehen"
+    },
+    "sum": {
+      "pos": "verb",
+      "forms": "sum, esse, fui, futurus (unregelm.)",
+      "gloss": "sein"
+    },
+    "superus": {
+      "pos": "adj",
+      "forms": "superus, -a, -um; Komparativ superior, superius",
+      "gloss": "ober, oben liegend; Komparativ 'der Obere, der Höhere'"
+    },
+    "tunc": {
+      "pos": "adv",
+      "forms": "tunc",
+      "gloss": "dann, zu dieser Zeit, damals"
+    },
+    "turbulentus": {
+      "pos": "adj",
+      "forms": "turbulentus, -a, -um (A-Dekl.)",
+      "gloss": "unruhig, aufgewühlt, trübe"
+    },
+    "tuus": {
+      "pos": "adj",
+      "forms": "tuus, -a, -um (A-Dekl.)",
+      "gloss": "dein, deine, dein"
+    },
+    "venio": {
+      "pos": "verb",
+      "forms": "venio, venire, veni, ventum (4. Konj.)",
+      "gloss": "kommen, sich begeben"
+    },
+    "veritas": {
+      "pos": "noun",
+      "forms": "veritas, veritatis, f. (3. Dekl.)",
+      "gloss": "Wahrheit"
+    },
+    "vis": {
+      "pos": "noun",
+      "forms": "vis, vis, f. (3. Dekl., i-Stamm; Akk. vim, Abl. vi; Pl. vires)",
+      "gloss": "Kraft, Gewalt, Menge"
+    },
+    "timeo": {
+      "pos": "verb",
+      "forms": "timeo, timere, timui (2. Konj.)",
+      "gloss": "fürchten, sich fürchten"
+    },
+    "haustus": {
+      "pos": "noun",
+      "forms": "haustus, -us, m. (4. Dekl.)",
+      "gloss": "Trinken, Schluck, Trinkstelle"
+    },
+    "contra": {
+      "pos": "adv",
+      "forms": "contra (Adv.; auch Präp. + Akk.)",
+      "gloss": "gegenüber, dagegen; als Erwiderung"
+    },
+    "aio": {
+      "pos": "verb",
+      "forms": "aio, ais, ait (defektiv)",
+      "gloss": "sagen, behaupten"
+    },
+    "nascor": {
+      "pos": "verb",
+      "forms": "nascor, nasci, natus sum (3. Konj. deponens)",
+      "gloss": "geboren werden, entstehen"
+    },
+    "homo": {
+      "pos": "noun",
+      "forms": "homo, hominis, m. (3. Dekl.)",
+      "gloss": "Mensch"
+    },
+    "idem": {
+      "pos": "pronoun",
+      "forms": "idem, eadem, idem",
+      "gloss": "derselbe, derselbige, dasselbe"
+    }
+  }
+}
