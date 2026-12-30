@@ -1,24 +1,15 @@
 import { actions, useStore } from './store';
-import { ThemeToggle } from './theme';
 
 interface BookmarksProps {
-  onBack: () => void;
   onOpenSentence: (textId: string, sentenceIdx: number) => void;
 }
 
-export default function Bookmarks({ onBack, onOpenSentence }: BookmarksProps) {
+export default function Bookmarks({ onOpenSentence }: BookmarksProps) {
   const { bookmarks } = useStore();
 
   return (
-    <main className="app-main">
-      <header className="screen-header">
-        <div className="screen-header-row">
-          <button className="linklike" onClick={onBack}>← Bibliothek</button>
-          <ThemeToggle />
-        </div>
-        <h1>Lesezeichen</h1>
-        <p className="subtitle">{bookmarks.length} gespeicherte Sätze</p>
-      </header>
+    <div className="bookmarks-popup">
+      <p className="subtitle">{bookmarks.length} gespeicherte Sätze</p>
 
       {bookmarks.length === 0 ? (
         <p>Noch keine Lesezeichen. Öffne einen Text und tippe 🔖 in der Kopfzeile, um den aktuellen Satz zu speichern.</p>
@@ -42,6 +33,6 @@ export default function Bookmarks({ onBack, onOpenSentence }: BookmarksProps) {
           ))}
         </ul>
       )}
-    </main>
+    </div>
   );
 }

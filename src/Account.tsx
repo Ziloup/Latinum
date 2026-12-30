@@ -14,14 +14,13 @@ export default function Account() {
 
   if (!supabaseConfigured) {
     return (
-      <section className="card account">
-        <h2>Konto &amp; Sync</h2>
+      <div className="account">
         <p>
           Supabase ist noch nicht konfiguriert. Trage <code>VITE_SUPABASE_URL</code> und{' '}
           <code>VITE_SUPABASE_ANON_KEY</code> in <code>.env.local</code> ein (Vorlage:{' '}
           <code>.env.example</code>). Bis dahin bleiben alle Daten lokal im Browser.
         </p>
-      </section>
+      </div>
     );
   }
 
@@ -46,8 +45,7 @@ export default function Account() {
 
   if (!session) {
     return (
-      <section className="card account">
-        <h2>Konto &amp; Sync</h2>
+      <div className="account">
         <p>
           Optional: Ein Konto mit Benutzername + Passwort — Wortliste, Lesezeichen und
           Fortschritt werden synchronisiert. Ohne Konto bleiben alle Daten lokal im Browser.
@@ -122,13 +120,12 @@ export default function Account() {
           </button>
         </form>
         {message && <p className="account-message">{message}</p>}
-      </section>
+      </div>
     );
   }
 
   return (
-    <section className="card account">
-      <h2>Konto &amp; Sync</h2>
+    <div className="account">
       <p>Angemeldet als {session.user.email}</p>
       <div className="bookmark-actions">
         <button
@@ -143,6 +140,6 @@ export default function Account() {
         <button className="linklike" onClick={() => void supabase!.auth.signOut()}>Abmelden</button>
       </div>
       {message && <p className="account-message">{message}</p>}
-    </section>
+    </div>
   );
 }
