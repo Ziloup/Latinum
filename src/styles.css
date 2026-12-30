@@ -113,7 +113,12 @@ h1 { color: var(--accent); margin-bottom: 0; }
   border-radius: 4px;
 }
 .word:hover { background: var(--accent-soft); }
-.word.connected { border-bottom: 2px solid #b98a2f; }
+.word.rel-adj-noun, .legend .rel-adj-noun { border-bottom: 2px solid #b98a2f; }
+.word.rel-subj-verb, .legend .rel-subj-verb { border-bottom: 2px solid #2f6fb9; }
+.word.rel-prep-obj, .legend .rel-prep-obj { border-bottom: 2px solid #2f7d4f; }
+
+.legend { display: flex; gap: 1rem; font-size: 0.75rem; color: #6b6255; margin: 0.25rem 0; }
+.legend span { padding-bottom: 2px; }
 .word.aligned { background: #e7eef7; }
 .word.selected { background: var(--accent); color: #fdf6ec; }
 
@@ -164,3 +169,58 @@ h1 { color: var(--accent); margin-bottom: 0; }
   .overlay { align-items: center; }
   .word-card { border-radius: 12px; }
 }
+
+.home-nav { display: flex; gap: 1.25rem; margin: 1rem 0; }
+
+.text-list { list-style: none; padding: 0; }
+.text-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.text-meta { font-size: 0.85rem; color: #6b6255; }
+
+.read-button {
+  background: var(--accent);
+  color: #fdf6ec;
+  border: none;
+  border-radius: 6px;
+  padding: 0.35rem 0.9rem;
+  white-space: nowrap;
+}
+.read-button:disabled { opacity: 0.4; cursor: default; }
+
+.screen-header h1 { margin-bottom: 0; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin: 1rem 0; }
+.filters label { font-size: 0.85rem; color: #6b6255; display: flex; flex-direction: column; gap: 0.25rem; }
+.filters select { font-family: inherit; font-size: 1rem; padding: 0.2rem; }
+
+.app-main.wide { max-width: 100%; }
+
+.word-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.word-table th, .word-table td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.word-table th { color: var(--accent); }
+.sentence-quote { font-size: 0.85rem; color: #6b6255; margin-top: 0.2rem; }
+
+.bookmark-list { list-style: none; padding: 0; }
+.bookmark-item .sentence { font-size: 1.15rem; }
+.note-input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fffdf8;
+  margin: 0.5rem 0;
+}
+.bookmark-actions { display: flex; gap: 1rem; align-items: center; }
+
+.save-word {
+  background: var(--accent);
+  color: #fdf6ec;
+  border: none;
+  border-radius: 6px;
+  padding: 0.35rem 0.9rem;
+}
+
+.essays h2 { color: var(--accent); font-size: 1.3rem; }
+.essays h3 { color: var(--accent); font-size: 1.1rem; margin-bottom: 0.25rem; }
+.essays p { margin: 0.4rem 0; }

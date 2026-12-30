@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { DeSentence, LatinToken, TextContent } from './content';
+import { loadEssays, type DeSentence, type LatinToken, type LinkRel, type TextContent } from './content';
+import { actions, bookmarkId, useStore, wordId } from './store';
 
 interface ReaderProps {
   content: TextContent;
+  initialSentence: number;
   onBack: () => void;
 }
 
@@ -11,14 +13,31 @@ interface DeSelection {
   tokenIndex: number;
 }
 
-export default function Reader({ content, onBack }: ReaderProps) {
-  const [sentenceIdx, setSentenceIdx] = useState(0);
-  const [macrons, setMacrons] = useState(false);
-  const [parallel, setParallel] = useState(false);
+function Essays({ markdown }: { markdown: string }) {
+  return (
+    <section className="card essays">
+      {markdown.split('\n').map((line, i) => {
+        if (line.startsWith('## ')) return <h3 key={i}>{line.slice(3)}</h3>;
+        if (line.startsWith('# ')) return <h2 key={i}>{line.slice(2)}</h2>;
+        if (!line.trim()) return null;
+        return <p key={i}>{line}</p>;
+      })}
+    </section>
+  );
+}
+
+export default function Reader({ content, initialSentence, onBack }: ReaderProps) {
+  const store = useStore();
+  const { settings } = store;
+  const [sentenceIdx, setSentenceIdx] = useState(initialSentence);
   const [selectedLa, setSelectedLa] = useState<number | null>(null);
   const [selectedDe, setSelectedDe] = useState<DeSelection | null>(null);
+  const [hoveredLa, setHoveredLa] = useState<number | null>(null);
+  const [showEssays, setShowEssays] = useState(false);
+  const [essays, setEssays] = useState<string | null>(null);
 
   const sentence = content.latin[sentenceIdx];
+  const sentenceText = sentence.tokens.map((t) => t.text).join(' ');
   const deSentences = useMemo(
     () => sentence.alignment.de.map((id) => content.de.find((d) => d.id === id)).filter((d): d is DeSentence => Boolean(d)),
     [content.de, sentence],
@@ -27,7 +46,14 @@ export default function Reader({ content, onBack }: ReaderProps) {
   useEffect(() => {
     setSelectedLa(null);
     setSelectedDe(null);
-  }, [sentenceIdx]);
+    setHoveredLa(null);
+    actions.updateProgress(content.manifest.id, sentenceIdx, content.latin.length);
+  }, [sentenceIdx, content.manifest.id, content.latin.length]);
+
+  useEffect(() => {
+    if (!showEssays || essays !== null || !content.manifest.files.essays) return;
+    loadEssays(content.manifest.id, content.manifest.files.essays).then(setEssays);
+  }, [showEssays, essays, content.manifest]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -44,16 +70,17 @@ export default function Reader({ content, onBack }: ReaderProps) {
     return () => window.removeEventListener('keydown', onKey);
   }, [content.latin.length]);
 
-  const connectedLa = useMemo(() => {
-    const set = new Set<number>();
-    if (selectedLa === null) return set;
-    const token = sentence.tokens[selectedLa];
-    for (const link of token.links) set.add(link.to);
+  const activeLa = hoveredLa ?? selectedLa;
+  const connections = useMemo(() => {
+    const map = new Map<number, LinkRel>();
+    if (activeLa === null || !settings.connected) return map;
+    const token = sentence.tokens[activeLa];
+    for (const link of token.links) map.set(link.to, link.rel);
     sentence.tokens.forEach((t) => {
-      for (const link of t.links) if (link.to === selectedLa) set.add(t.i);
+      for (const link of t.links) if (link.to === activeLa) map.set(t.i, link.rel);
     });
-    return set;
-  }, [sentence, selectedLa]);
+    return map;
+  }, [sentence, activeLa, settings.connected]);
 
   const alignedDe = useMemo(() => {
     const set = new Set<string>();
@@ -85,7 +112,28 @@ export default function Reader({ content, onBack }: ReaderProps) {
       ? selectedDeSentence.alignment.map.filter(([, de]) => de === selectedDe.tokenIndex).map(([la]) => sentence.tokens[la])
       : [];
 
-  const wordDisplay = (t: LatinToken) => (macrons ? t.textMacron : t.text);
+  const wordDisplay = (t: LatinToken) => (settings.macrons ? t.textMacron : t.text);
+  const bookmarked = store.bookmarks.some((b) => b.id === bookmarkId(content.manifest.id, sentence.id));
+  const saved = selectedToken
+    ? store.words.some((w) => w.id === wordId(content.manifest.id, sentence.id, selectedToken.i))
+    : false;
+
+  const toggleSaveWord = (t: LatinToken) => {
+    actions.toggleWord({
+      id: wordId(content.manifest.id, sentence.id, t.i),
+      textId: content.manifest.id,
+      textTitle: content.manifest.title,
+      level: content.manifest.level,
+      sentenceId: sentence.id,
+      sentenceIdx,
+      tokenIndex: t.i,
+      form: t.norm,
+      lemma: t.lemma,
+      pos: t.pos,
+      gloss: t.dict.join(', '),
+      sentenceText,
+    });
+  };
 
   return (
     <div className="reader">
@@ -96,15 +144,29 @@ export default function Reader({ content, onBack }: ReaderProps) {
           <span className="badge">{content.manifest.levelLabelDe}</span>
         </div>
         <div className="topbar-actions">
-          <button className={macrons ? 'toggle active' : 'toggle'} onClick={() => setMacrons((v) => !v)} title="Makron ein-/ausblenden">Ā</button>
-          <button className={parallel ? 'toggle active' : 'toggle'} onClick={() => setParallel((v) => !v)} title="Parallelansicht">DE</button>
+          <button className={settings.macrons ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('macrons', !settings.macrons)} title="Makron ein-/ausblenden">Ā</button>
+          <button className={settings.parallel ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('parallel', !settings.parallel)} title="Parallelansicht">DE</button>
+          <button className={settings.connected ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('connected', !settings.connected)} title="Verknüpfte Wörter hervorheben">Bezüge</button>
+          <button className={bookmarked ? 'toggle active' : 'toggle'} onClick={() => actions.toggleBookmark({ textId: content.manifest.id, sentenceId: sentence.id, sentenceIdx, sentenceText })} title="Satz als Lesezeichen">🔖</button>
+          {content.manifest.files.essays && (
+            <button className={showEssays ? 'toggle active' : 'toggle'} onClick={() => setShowEssays((v) => !v)} title="Kontext-Essays">Kontext</button>
+          )}
         </div>
       </header>
 
       <main className="reader-main">
         <p className="progress">
           Satz {sentenceIdx + 1} von {content.latin.length} · Verse {sentence.verses.join('–')}
+          {store.progress[content.manifest.id] && ` · ${store.progress[content.manifest.id].percent}% gelesen`}
         </p>
+
+        {settings.connected && (
+          <p className="legend">
+            <span className="rel-adj-noun">Adjektiv–Nomen</span>
+            <span className="rel-subj-verb">Subjekt–Verb</span>
+            <span className="rel-prep-obj">Präposition–Nomen</span>
+          </p>
+        )}
 
         <section className="card sentence-card">
           <p className="sentence latin">
@@ -114,9 +176,13 @@ export default function Reader({ content, onBack }: ReaderProps) {
                 className={
                   'word' +
                   (selectedLa === t.i ? ' selected' : '') +
-                  (connectedLa.has(t.i) ? ' connected' : '') +
-                  (alignedLa.has(t.i) ? ' aligned' : '')
+                  (alignedLa.has(t.i) ? ' aligned' : '') +
+                  (connections.has(t.i) ? ` rel-${connections.get(t.i)}` : '')
                 }
+                onMouseEnter={() => setHoveredLa(t.i)}
+                onMouseLeave={() => setHoveredLa(null)}
+                onFocus={() => setHoveredLa(t.i)}
+                onBlur={() => setHoveredLa(null)}
                 onClick={() => {
                   setSelectedLa(t.i);
                   setSelectedDe(null);
@@ -128,7 +194,7 @@ export default function Reader({ content, onBack }: ReaderProps) {
           </p>
         </section>
 
-        {parallel && (
+        {settings.parallel && (
           <section className="card sentence-card german">
             {deSentences.map((d) => (
               <p className="sentence" key={d.id}>
@@ -151,6 +217,10 @@ export default function Reader({ content, onBack }: ReaderProps) {
               </p>
             ))}
           </section>
+        )}
+
+        {showEssays && content.manifest.files.essays && (
+          essays !== null ? <Essays markdown={essays} /> : <p>Lade Essays …</p>
         )}
 
         <nav className="pager">
@@ -182,6 +252,11 @@ export default function Reader({ content, onBack }: ReaderProps) {
                     {content.dictionary[selectedToken.lemma].gloss}
                   </p>
                 )}
+                <p>
+                  <button className="save-word" onClick={() => toggleSaveWord(selectedToken)}>
+                    {saved ? 'Gemerkt ✓ (entfernen)' : '+ Wort zur Wortliste'}
+                  </button>
+                </p>
                 {selectedToken.links.length > 0 && (
                   <p className="links">
                     Bezüge:{' '}

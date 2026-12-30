@@ -29,8 +29,11 @@ function loadText(textId) {
 const VALID_RELS = new Set(['adj-noun', 'subj-verb', 'prep-obj']);
 const VALID_POS = new Set(['prep', 'conj', 'noun', 'verb', 'participle', 'adj', 'pronoun', 'adv', 'numeral', 'interj']);
 
-function validateText({ manifest, latin, de, dictionary }) {
+function validateText({ dir, manifest, latin, de, dictionary }) {
   if (latin.id !== manifest.id || de.id !== manifest.id) fail('text id mismatch between manifest and content files');
+  if (manifest.files.essays && !existsSync(join(dir, manifest.files.essays))) {
+    fail(`essays file missing: ${manifest.files.essays}`);
+  }
   const deById = new Map(de.sentences.map((s) => [s.id, s]));
   const laById = new Map(latin.sentences.map((s) => [s.id, s]));
   if (deById.size !== de.sentences.length) fail('duplicate de sentence ids');

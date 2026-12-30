@@ -9,6 +9,7 @@ curation state of the first text, **Phaedrus 1.1, Lupus et agnus** (`phaedrus-lu
 - `latin.json` — sentences with fully annotated tokens.
 - `de.json` — aligned German translation with token-level alignment maps.
 - `dictionary.json` — lemma entries used by this text.
+- `essays-de.md` — context essays (historical / linguistic / reception), referenced from the manifest as `files.essays`.
 - `../index.json` — list of all available text ids (drives the library screen).
 
 ## Schema notes

@@ -23,7 +23,11 @@ npm run icons           # regenerate PWA icons
 
 ## Status
 
-- Milestone 1 (in progress): scaffold, PWA, first curated text
-  **Phaedrus 1.1, Lupus et agnus** (Novicius), sentence reader with word card,
-  macron toggle and parallel view with click-linked alignment.
+- Milestone 1: scaffold, PWA, first curated text **Phaedrus 1.1, Lupus et agnus**
+  (Novicius), sentence reader with word card, macron toggle and parallel view
+  with click-linked alignment.
+- Milestone 2 (learning layer): connected-word highlighting (adj-noun, subj-verb,
+  prep-obj), per-word saving with global word list, filters and CSV export,
+  reading progress, sentence bookmarks with notes, context essays.
+  User data is stored local-first (localStorage); Supabase auth/sync is a separate step.
 - See [CONTENT.md](CONTENT.md) for the content schema, sources and curation decisions.
