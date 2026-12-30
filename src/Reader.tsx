@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { loadEssays, type DeSentence, type LatinToken, type LinkRel, type Paradigm, type TextContent } from './content';
 import { actions, bookmarkId, useStore, wordId } from './store';
 import { ThemeToggle } from './theme';
+import { InfoIcon, WordsIcon } from './icons';
 
 interface ReaderProps {
   content: TextContent;
@@ -318,13 +319,42 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
       </main>
 
       {(selectedToken || selectedDeToken) && (
-        <div className="overlay" onClick={() => { setSelectedLa(null); setSelectedDe(null); }}>
-          <aside className="word-card" onClick={(e) => e.stopPropagation()}>
+        <div className="overlay reader-overlay" onClick={() => { setSelectedLa(null); setSelectedDe(null); }}>
+          <aside
+            className="word-card"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Wortdetails"
+            onClick={(e) => e.stopPropagation()}
+          >
             {selectedToken && (
               <>
                 <header>
-                  <h2>{selectedToken.norm}</h2>
-                  <span className="badge">{selectedToken.pos}</span>
+                  <div className="word-card-heading">
+                    <h2>{selectedToken.lemma}</h2>
+                    <button
+                      type="button"
+                      className="word-info-button"
+                      onClick={() => setFullView((v) => !v)}
+                      title="Flexion und Vorkommen"
+                      aria-label="Flexion und Vorkommen"
+                      aria-expanded={fullView}
+                      aria-controls="word-details"
+                    >
+                      <InfoIcon />
+                    </button>
+                    <span className="badge">{selectedToken.pos}</span>
+                  </div>
+                  <button
+                    type="button"
+                    className="save-word wordlist-button"
+                    onClick={() => toggleSaveWord(selectedToken)}
+                    title={saved ? 'Wort aus der Wortliste entfernen' : 'Wort zur Wortliste hinzufügen'}
+                    aria-pressed={saved}
+                  >
+                    <WordsIcon />
+                    <span>{saved ? 'Gemerkt ✓' : 'Wortliste'}</span>
+                  </button>
                 </header>
                 <p className="analysis">{selectedToken.analysis}</p>
                 <p className="gloss">{selectedToken.dict.join(' · ')}</p>
@@ -335,13 +365,8 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
                     {content.dictionary[selectedToken.lemma].gloss}
                   </p>
                 )}
-                <p>
-                  <button className="linklike" onClick={() => setFullView((v) => !v)}>
-                    {fullView ? '↑ Kompakte Ansicht' : 'Vollansicht: Flexion & Vorkommen ↓'}
-                  </button>
-                </p>
                 {fullView && (
-                  <div className="full-view">
+                  <div className="full-view" id="word-details">
                     <ParadigmTable
                       paradigm={content.dictionary[selectedToken.lemma]?.paradigm}
                       currentForm={selectedToken.norm}
@@ -363,11 +388,6 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
                     )}
                   </div>
                 )}
-                <p>
-                  <button className="save-word" onClick={() => toggleSaveWord(selectedToken)}>
-                    {saved ? 'Gemerkt ✓ (entfernen)' : '+ Wort zur Wortliste'}
-                  </button>
-                </p>
                 {selectedToken.links.length > 0 && (
                   <p className="links">
                     Bezüge:{' '}
@@ -397,8 +417,10 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
             {selectedDeToken && (
               <>
                 <header>
-                  <h2>{selectedDeToken.text}</h2>
-                  <span className="badge">de</span>
+                  <div className="word-card-heading">
+                    <h2>{selectedDeToken.text}</h2>
+                    <span className="badge">de</span>
+                  </div>
                 </header>
                 <p className="gloss">Zugehörige lateinische Wörter:</p>
                 <p className="links">
@@ -411,7 +433,6 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
                 </p>
               </>
             )}
-            <button className="close" onClick={() => { setSelectedLa(null); setSelectedDe(null); }}>Schließen</button>
           </aside>
         </div>
       )}
