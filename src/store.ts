@@ -37,6 +37,21 @@ export interface StoreState {
   settings: { macrons: boolean; parallel: boolean; connected: boolean };
 }
 
+export interface SyncHooks {
+  onWordUpsert?: (w: SavedWord) => void;
+  onWordDelete?: (id: string) => void;
+  onBookmarkUpsert?: (b: Bookmark) => void;
+  onBookmarkDelete?: (id: string) => void;
+  onProgress?: (textId: string, p: TextProgress) => void;
+  onSettings?: (s: StoreState['settings']) => void;
+}
+
+let syncHooks: SyncHooks = {};
+
+export function setSyncHooks(hooks: SyncHooks) {
+  syncHooks = hooks;
+}
+
 const KEY = 'latinum.store.v1';
 
 const defaultState: StoreState = {
@@ -90,48 +105,69 @@ export const actions = {
   toggleWord(word: SavedWord) {
     const id = wordId(word.textId, word.sentenceId, word.tokenIndex);
     const exists = state.words.some((w) => w.id === id);
-    commit({
-      ...state,
-      words: exists ? state.words.filter((w) => w.id !== id) : [...state.words, { ...word, id }],
-    });
+    if (exists) {
+      commit({ ...state, words: state.words.filter((w) => w.id !== id) });
+      syncHooks.onWordDelete?.(id);
+    } else {
+      const saved = { ...word, id };
+      commit({ ...state, words: [...state.words, saved] });
+      syncHooks.onWordUpsert?.(saved);
+    }
   },
   removeWord(id: string) {
     commit({ ...state, words: state.words.filter((w) => w.id !== id) });
+    syncHooks.onWordDelete?.(id);
   },
   toggleBookmark(b: Omit<Bookmark, 'id' | 'note'>) {
     const id = bookmarkId(b.textId, b.sentenceId);
     const exists = state.bookmarks.some((x) => x.id === id);
     if (exists) {
       commit({ ...state, bookmarks: state.bookmarks.filter((x) => x.id !== id) });
+      syncHooks.onBookmarkDelete?.(id);
     } else {
-      commit({ ...state, bookmarks: [...state.bookmarks, { ...b, id, note: '' }] });
+      const saved: Bookmark = { ...b, id, note: '' };
+      commit({ ...state, bookmarks: [...state.bookmarks, saved] });
+      syncHooks.onBookmarkUpsert?.(saved);
     }
   },
   removeBookmark(id: string) {
     commit({ ...state, bookmarks: state.bookmarks.filter((b) => b.id !== id) });
+    syncHooks.onBookmarkDelete?.(id);
   },
   setBookmarkNote(id: string, note: string) {
+    const existing = state.bookmarks.find((b) => b.id === id);
     commit({
       ...state,
       bookmarks: state.bookmarks.map((b) => (b.id === id ? { ...b, note } : b)),
     });
+    if (existing) syncHooks.onBookmarkUpsert?.({ ...existing, note });
   },
   updateProgress(textId: string, lastSentence: number, total: number) {
     const prev = state.progress[textId];
     if (prev && prev.lastSentence === lastSentence) return;
-    commit({
-      ...state,
-      progress: {
-        ...state.progress,
-        [textId]: {
-          lastSentence,
-          percent: Math.round(((lastSentence + 1) / total) * 100),
-          finished: lastSentence >= total - 1,
-        },
-      },
-    });
+    const entry: TextProgress = {
+      lastSentence,
+      percent: Math.round(((lastSentence + 1) / total) * 100),
+      finished: lastSentence >= total - 1,
+    };
+    commit({ ...state, progress: { ...state.progress, [textId]: entry } });
+    syncHooks.onProgress?.(textId, entry);
   },
   setSetting<K extends keyof StoreState['settings']>(key: K, value: StoreState['settings'][K]) {
-    commit({ ...state, settings: { ...state.settings, [key]: value } });
+    const settings = { ...state.settings, [key]: value };
+    commit({ ...state, settings });
+    syncHooks.onSettings?.(settings);
+  },
+  mergeServer(data: { words: SavedWord[]; bookmarks: Bookmark[]; progress: Record<string, TextProgress> }) {
+    const words = new Map(state.words.map((w) => [w.id, w]));
+    for (const w of data.words) if (!words.has(w.id)) words.set(w.id, w);
+    const bookmarks = new Map(state.bookmarks.map((b) => [b.id, b]));
+    for (const b of data.bookmarks) if (!bookmarks.has(b.id)) bookmarks.set(b.id, b);
+    const progress = { ...state.progress };
+    for (const [textId, p] of Object.entries(data.progress)) {
+      const local = progress[textId];
+      if (!local || p.percent > local.percent) progress[textId] = p;
+    }
+    commit({ ...state, words: [...words.values()], bookmarks: [...bookmarks.values()], progress });
   },
 };
