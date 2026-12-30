@@ -1,0 +1,51 @@
+{
+  "id": "canis-per-fluvium-carnem-ferens",
+  "title": "Phaedrus: Canis per fluvium carnem ferens",
+  "titleDe": "Der Hund, der über einen Fluß ein Stück Fleisch trägt",
+  "author": "Gaius Iulius Phaedrus",
+  "level": "novicius",
+  "levelLabelDe": "Anfänger",
+  "reference": "Fabulae Aesopiae, Liber I, Fabula 4 (7 Verse + Epimythion, 2 Sätze)",
+  "files": {
+    "latin": "latin.json",
+    "de": "de.json",
+    "dictionary": "dictionary.json",
+    "essays": "essays-de.md"
+  },
+  "sources": [
+    {
+      "role": "latin",
+      "title": "Phaedri Aug. liberti Fabularum Aesopiarum libri V, ed. L. Mueller",
+      "publisher": "B. G. Teubner, Leipzig 1876",
+      "license": "public domain",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0118:book=1:poem=4"
+    },
+    {
+      "role": "de",
+      "title": "Phaeders Aesopische Fabeln, deutsch und in reimfreien Jamben übersetzt von J. G. Gericke, 2. Aufl. (Fabel 4)",
+      "publisher": "Johann Friedrich Korn der Ältere, Breslau 1788",
+      "license": "public domain",
+      "url": "https://archive.org/details/10242436bsb",
+      "notes": "Fraktur-OCR gegen den Scan (leaf 19) und eine zweite OCR verifiziert; Original-Schreibweise weitgehend beibehalten ('verliert' aus OCR 'verliehrt' korrigiert)."
+    },
+    {
+      "role": "reference",
+      "title": "The Fables of Phædrus, prose trans. H. T. Riley, metrical trans. C. Smart",
+      "publisher": "Project Gutenberg #25512",
+      "license": "public domain",
+      "url": "https://www.gutenberg.org/ebooks/25512",
+      "notes": "Nur zur Verifikation der Sinnesfassung."
+    }
+  ],
+  "curation": {
+    "method": "handcurated",
+    "readingUnit": "grammatical sentence; token.v = verse number (Mueller); Epimythion steht unnummeriert in der Titelzeile (v = 1)",
+    "macrons": "deferred: textMacron = text for now",
+    "notes": [
+      "Das erzählende Period (v2-7) ist ein grammatischer Satz; Gericke teilt ihn in 6 deutsche Sätze (de-s001..de-s006).",
+      "Perseus capitalisiert Versanfänge; Großschreibung auf Satzanfänge normalisiert.",
+      "Dictionary-Glossare vom Kurator erstellt (Georges/Lewis & Short als Orientierung), keine direkte Extraktion.",
+      "adtingo: Perfektstamm unsicher, Paradigma zur manuellen Prüfung markiert."
+    ]
+  }
+}

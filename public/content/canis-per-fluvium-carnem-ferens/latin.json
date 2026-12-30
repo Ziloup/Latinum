@@ -1,0 +1,882 @@
+{
+  "id": "canis-per-fluvium-carnem-ferens",
+  "level": "novicius",
+  "sentences": [
+    {
+      "id": "s001",
+      "verses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 2,
+          "text": "Canis",
+          "textMacron": "Canis",
+          "norm": "canis",
+          "lemma": "canis",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. zu canis (Hund); Subjekt von vidit, ferret, voluit",
+          "dict": [
+            "Hund"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 2,
+          "text": "per",
+          "textMacron": "per",
+          "norm": "per",
+          "lemma": "per",
+          "pos": "prep",
+          "morph": {
+            "gov": "acc"
+          },
+          "analysis": "Präposition mit Akkusativ: 'durch'",
+          "dict": [
+            "durch"
+          ],
+          "links": [
+            {
+              "to": 2,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "v": 2,
+          "text": "flumen",
+          "textMacron": "flumen",
+          "norm": "flumen",
+          "lemma": "flumen",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. zu flumen (Fluss), Objekt zu per; Titelvariante fluvium",
+          "dict": [
+            "Fluss"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 2,
+          "text": "carnem",
+          "textMacron": "carnem",
+          "norm": "carnem",
+          "lemma": "caro",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu caro (Fleisch), Objekt zu ferret",
+          "dict": [
+            "Fleisch"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 2,
+          "text": "cum",
+          "textMacron": "cum",
+          "norm": "cum",
+          "lemma": "cum",
+          "pos": "conj",
+          "morph": {},
+          "analysis": "Konjunktion 'während, als' + Konjunktiv (cum ferret)",
+          "dict": [
+            "während, als"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 2,
+          "text": "ferret",
+          "textMacron": "ferret",
+          "norm": "ferret",
+          "lemma": "fero",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "imperf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Imperf. Konj. Akt. zu fero (tragen)",
+          "dict": [
+            "tragen, bringen"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "v": 2,
+          "text": "natans,",
+          "textMacron": "natans,",
+          "norm": "natans",
+          "lemma": "nato",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Partizip Präsens Akt. zu nato (schwimmen), Nom. Sg. Masc. zu canis",
+          "dict": [
+            "schwimmend"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "v": 3,
+          "text": "lympharum",
+          "textMacron": "lympharum",
+          "norm": "lympharum",
+          "lemma": "lympha",
+          "pos": "noun",
+          "morph": {
+            "case": "gen",
+            "number": "pl",
+            "gender": "f"
+          },
+          "analysis": "Gen. Pl. Fem. zu lympha (Wasser, poet.), hängt an speculo",
+          "dict": [
+            "Wasser (poet.)"
+          ],
+          "links": []
+        },
+        {
+          "i": 8,
+          "v": 3,
+          "text": "in",
+          "textMacron": "in",
+          "norm": "in",
+          "lemma": "in",
+          "pos": "prep",
+          "morph": {
+            "gov": "abl"
+          },
+          "analysis": "Präposition mit Ablativ: 'in, im'",
+          "dict": [
+            "in, im"
+          ],
+          "links": [
+            {
+              "to": 9,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "v": 3,
+          "text": "speculo",
+          "textMacron": "speculo",
+          "norm": "speculo",
+          "lemma": "speculum",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Abl. Sg. Neut. zu speculum (Spiegel), Objekt zu in",
+          "dict": [
+            "Spiegel"
+          ],
+          "links": []
+        },
+        {
+          "i": 10,
+          "v": 3,
+          "text": "vidit",
+          "textMacron": "vidit",
+          "norm": "vidit",
+          "lemma": "video",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu video (sehen)",
+          "dict": [
+            "sehen"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 11,
+          "v": 3,
+          "text": "simulacrum",
+          "textMacron": "simulacrum",
+          "norm": "simulacrum",
+          "lemma": "simulacrum",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. zu simulacrum (Bild), Objekt zu vidit",
+          "dict": [
+            "Bild, Abbild"
+          ],
+          "links": []
+        },
+        {
+          "i": 12,
+          "v": 3,
+          "text": "suum,",
+          "textMacron": "suum,",
+          "norm": "suum",
+          "lemma": "suus",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. zu suus (sein), bestätigt simulacrum",
+          "dict": [
+            "sein, seine"
+          ],
+          "links": [
+            {
+              "to": 11,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 13,
+          "v": 4,
+          "text": "Aliamque",
+          "textMacron": "Aliamque",
+          "norm": "aliamque",
+          "lemma": "alius",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu alius: 'eine andere'; -que enklitisch = 'und', bestätigt praedam",
+          "dict": [
+            "ein ander(e)"
+          ],
+          "links": [
+            {
+              "to": 14,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 14,
+          "v": 4,
+          "text": "praedam",
+          "textMacron": "praedam",
+          "norm": "praedam",
+          "lemma": "praeda",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Akk. Sg. Fem. zu praeda (Beute), Subjekt des Infinitivs ferri",
+          "dict": [
+            "Beute, Raub"
+          ],
+          "links": []
+        },
+        {
+          "i": 15,
+          "v": 4,
+          "text": "ab",
+          "textMacron": "ab",
+          "norm": "ab",
+          "lemma": "ab",
+          "pos": "prep",
+          "morph": {
+            "gov": "abl"
+          },
+          "analysis": "Präposition mit Ablativ: 'von'",
+          "dict": [
+            "von"
+          ],
+          "links": [
+            {
+              "to": 16,
+              "rel": "prep-obj"
+            }
+          ]
+        },
+        {
+          "i": 16,
+          "v": 4,
+          "text": "altero",
+          "textMacron": "altero",
+          "norm": "altero",
+          "lemma": "alter",
+          "pos": "pronoun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Abl. Sg. Masc. zu alter: 'von einem anderen'",
+          "dict": [
+            "ein ander(er)"
+          ],
+          "links": []
+        },
+        {
+          "i": 17,
+          "v": 4,
+          "text": "ferri",
+          "textMacron": "ferri",
+          "norm": "ferri",
+          "lemma": "fero",
+          "pos": "verb",
+          "morph": {
+            "tense": "pres",
+            "voice": "pass"
+          },
+          "analysis": "Präs. Pass. Infinitiv zu fero: 'getragen werden' (mit praedam als Subjekt)",
+          "dict": [
+            "getragen werden"
+          ],
+          "links": []
+        },
+        {
+          "i": 18,
+          "v": 4,
+          "text": "putans",
+          "textMacron": "putans",
+          "norm": "putans",
+          "lemma": "puto",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Partizip Präsens Akt. zu puto (glauben), Nom. Sg. Masc. zu canis",
+          "dict": [
+            "glaubend, meinend"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 19,
+          "v": 5,
+          "text": "eripere",
+          "textMacron": "eripere",
+          "norm": "eripere",
+          "lemma": "eripio",
+          "pos": "verb",
+          "morph": {
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Präs. Akt. Infinitiv zu eripio (entreisen), Objekt zu voluit",
+          "dict": [
+            "entreisen, rauben"
+          ],
+          "links": []
+        },
+        {
+          "i": 20,
+          "v": 5,
+          "text": "voluit;",
+          "textMacron": "voluit;",
+          "norm": "voluit",
+          "lemma": "volo",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu volo (wollen)",
+          "dict": [
+            "wollen"
+          ],
+          "links": [
+            {
+              "to": 0,
+              "rel": "subj-verb"
+            }
+          ]
+        },
+        {
+          "i": 21,
+          "v": 5,
+          "text": "verum",
+          "textMacron": "verum",
+          "norm": "verum",
+          "lemma": "verum",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'allerdings, aber' (leitet die Gegenbemerkung ein)",
+          "dict": [
+            "allerdings, aber"
+          ],
+          "links": []
+        },
+        {
+          "i": 22,
+          "v": 5,
+          "text": "decepta",
+          "textMacron": "decepta",
+          "norm": "decepta",
+          "lemma": "decipio",
+          "pos": "participle",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f",
+            "tense": "perf",
+            "voice": "pass"
+          },
+          "analysis": "Partizip Perf. Pass. zu decipio (täuschen), Nom. Sg. Fem. zu aviditas",
+          "dict": [
+            "getäuscht"
+          ],
+          "links": [
+            {
+              "to": 23,
+              "rel": "adj-noun"
+            }
+          ]
+        },
+        {
+          "i": 23,
+          "v": 5,
+          "text": "aviditas",
+          "textMacron": "aviditas",
+          "norm": "aviditas",
+          "lemma": "aviditas",
+          "pos": "noun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "f"
+          },
+          "analysis": "Nom. Sg. Fem. zu aviditas (Gier), Subjekt zu decepta",
+          "dict": [
+            "Gier, Habgier"
+          ],
+          "links": []
+        },
+        {
+          "i": 24,
+          "v": 6,
+          "text": "et",
+          "textMacron": "et",
+          "norm": "et",
+          "lemma": "et",
+          "pos": "conj",
+          "morph": {},
+          "analysis": "Konjunktion 'und'",
+          "dict": [
+            "und"
+          ],
+          "links": []
+        },
+        {
+          "i": 25,
+          "v": 6,
+          "text": "quem",
+          "textMacron": "quem",
+          "norm": "quem",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Akk. Sg. Masc. (Relativ): 'den', Objekt zu tenebat, bezieht sich auf cibum",
+          "dict": [
+            "den (welchen)"
+          ],
+          "links": []
+        },
+        {
+          "i": 26,
+          "v": 6,
+          "text": "tenebat",
+          "textMacron": "tenebat",
+          "norm": "tenebat",
+          "lemma": "teneo",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "imperf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Imperf. Akt. zu teneo (halten); Subjekt canis unausgesprochen",
+          "dict": [
+            "halten"
+          ],
+          "links": []
+        },
+        {
+          "i": 27,
+          "v": 6,
+          "text": "ore",
+          "textMacron": "ore",
+          "norm": "ore",
+          "lemma": "os",
+          "pos": "noun",
+          "morph": {
+            "case": "abl",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Abl. Sg. Neut. zu os (Mund; Abl. ore, unregelmäßig), mit tenebat",
+          "dict": [
+            "Mund"
+          ],
+          "links": []
+        },
+        {
+          "i": 28,
+          "v": 6,
+          "text": "dimisit",
+          "textMacron": "dimisit",
+          "norm": "dimisit",
+          "lemma": "dimitto",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu dimitto (fallen lassen)",
+          "dict": [
+            "fallen lassen, entlassen"
+          ],
+          "links": []
+        },
+        {
+          "i": 29,
+          "v": 6,
+          "text": "cibum,",
+          "textMacron": "cibum,",
+          "norm": "cibum",
+          "lemma": "cibus",
+          "pos": "noun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Akk. Sg. Masc. zu cibus (Futter), Objekt zu dimisit",
+          "dict": [
+            "Futter, Speise"
+          ],
+          "links": []
+        },
+        {
+          "i": 30,
+          "v": 7,
+          "text": "nec",
+          "textMacron": "nec",
+          "norm": "nec",
+          "lemma": "nec",
+          "pos": "conj",
+          "morph": {},
+          "analysis": "Konjunktion 'und nicht, auch nicht'",
+          "dict": [
+            "und nicht"
+          ],
+          "links": []
+        },
+        {
+          "i": 31,
+          "v": 7,
+          "text": "quem",
+          "textMacron": "quem",
+          "norm": "quem",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Akk. Sg. Masc. (Relativ): 'den', Objekt zu petebat und adtingere",
+          "dict": [
+            "den (welchen)"
+          ],
+          "links": []
+        },
+        {
+          "i": 32,
+          "v": 7,
+          "text": "petebat",
+          "textMacron": "petebat",
+          "norm": "petebat",
+          "lemma": "peto",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "imperf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Imperf. Akt. zu peto (erstreben)",
+          "dict": [
+            "erstreben, suchen"
+          ],
+          "links": []
+        },
+        {
+          "i": 33,
+          "v": 7,
+          "text": "potuit",
+          "textMacron": "potuit",
+          "norm": "potuit",
+          "lemma": "possum",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "perf",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Perf. Akt. zu possum (können), mit Infinitiv adtingere",
+          "dict": [
+            "können"
+          ],
+          "links": []
+        },
+        {
+          "i": 34,
+          "v": 7,
+          "text": "adeo",
+          "textMacron": "adeo",
+          "norm": "adeo",
+          "lemma": "adeo",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'selbst, sogar'",
+          "dict": [
+            "selbst, sogar"
+          ],
+          "links": []
+        },
+        {
+          "i": 35,
+          "v": 7,
+          "text": "adtingere.",
+          "textMacron": "adtingere.",
+          "norm": "adtingere",
+          "lemma": "adtingo",
+          "pos": "verb",
+          "morph": {
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "Präs. Akt. Infinitiv zu adtingo (berühren, erreichen), Objekt zu potuit",
+          "dict": [
+            "berühren, erreichen"
+          ],
+          "links": []
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s001",
+          "de-s002",
+          "de-s003",
+          "de-s004",
+          "de-s005",
+          "de-s006"
+        ]
+      }
+    },
+    {
+      "id": "s002",
+      "verses": [
+        1
+      ],
+      "tokens": [
+        {
+          "i": 0,
+          "v": 1,
+          "text": "Amittit",
+          "textMacron": "Amittit",
+          "norm": "amittit",
+          "lemma": "amitto",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. Akt. zu amitto (verlieren)",
+          "dict": [
+            "verlieren"
+          ],
+          "links": []
+        },
+        {
+          "i": 1,
+          "v": 1,
+          "text": "merito",
+          "textMacron": "merito",
+          "norm": "merito",
+          "lemma": "merito",
+          "pos": "adv",
+          "morph": {},
+          "analysis": "Adv. 'zu Recht, verdientermaßen'",
+          "dict": [
+            "zu Recht"
+          ],
+          "links": []
+        },
+        {
+          "i": 2,
+          "v": 1,
+          "text": "proprium",
+          "textMacron": "proprium",
+          "norm": "proprium",
+          "lemma": "proprius",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. zu proprius, substantiviert: 'das Eigene', Objekt zu amittit",
+          "dict": [
+            "das Eigene"
+          ],
+          "links": []
+        },
+        {
+          "i": 3,
+          "v": 1,
+          "text": "qui",
+          "textMacron": "qui",
+          "norm": "qui",
+          "lemma": "qui",
+          "pos": "pronoun",
+          "morph": {
+            "case": "nom",
+            "number": "sg",
+            "gender": "m"
+          },
+          "analysis": "Nom. Sg. Masc. (Relativ): 'der', Subjekt zu adpetit",
+          "dict": [
+            "der (welcher)"
+          ],
+          "links": []
+        },
+        {
+          "i": 4,
+          "v": 1,
+          "text": "alienum",
+          "textMacron": "alienum",
+          "norm": "alienum",
+          "lemma": "alienus",
+          "pos": "adj",
+          "morph": {
+            "case": "acc",
+            "number": "sg",
+            "gender": "n"
+          },
+          "analysis": "Akk. Sg. Neut. zu alienus, substantiviert: 'das Fremde', Objekt zu adpetit",
+          "dict": [
+            "das Fremde"
+          ],
+          "links": []
+        },
+        {
+          "i": 5,
+          "v": 1,
+          "text": "adpetit.",
+          "textMacron": "adpetit.",
+          "norm": "adpetit",
+          "lemma": "adpeto",
+          "pos": "verb",
+          "morph": {
+            "person": 3,
+            "number": "sg",
+            "tense": "pres",
+            "voice": "act"
+          },
+          "analysis": "3. Pers. Sg. Präs. Akt. zu adpeto (begehren)",
+          "dict": [
+            "begehren, erstreben"
+          ],
+          "links": [
+            {
+              "to": 3,
+              "rel": "subj-verb"
+            }
+          ]
+        }
+      ],
+      "alignment": {
+        "de": [
+          "de-s007"
+        ]
+      }
+    }
+  ]
+}
