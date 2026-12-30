@@ -71,7 +71,7 @@ export interface Manifest {
   level: string;
   levelLabelDe: string;
   reference: string;
-  files: { latin: string; de: string; dictionary: string };
+  files: { latin: string; de: string; dictionary: string; essays?: string };
   sources: SourceEntry[];
   curation: { method: string; readingUnit: string; macrons: string; notes: string[] };
 }
@@ -94,6 +94,17 @@ async function getJson<T>(url: string): Promise<T> {
 export async function listTextIds(): Promise<string[]> {
   const entries = await getJson<{ id: string }[]>(`${BASE}/index.json`);
   return entries.map((e) => e.id);
+}
+
+export async function listManifests(): Promise<Manifest[]> {
+  const ids = await listTextIds();
+  return Promise.all(ids.map((id) => getJson<Manifest>(`${BASE}/${id}/manifest.json`)));
+}
+
+export async function loadEssays(id: string, file: string): Promise<string> {
+  const res = await fetch(`${BASE}/${id}/${file}`);
+  if (!res.ok) return '';
+  return res.text();
 }
 
 export async function loadText(id: string): Promise<TextContent> {

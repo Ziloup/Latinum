@@ -9,7 +9,8 @@
   "files": {
     "latin": "latin.json",
     "de": "de.json",
-    "dictionary": "dictionary.json"
+    "dictionary": "dictionary.json",
+    "essays": "essays-de.md"
   },
   "sources": [
     {

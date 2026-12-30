@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/*.png', 'content/**/*.json'],
+      includeAssets: ['icons/*.png', 'content/**/*'],
       manifest: {
         name: 'Latinum — Latein lesen',
         short_name: 'Latinum',
@@ -24,7 +24,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,png,svg,json}'],
+        globPatterns: ['**/*.{js,css,html,png,svg,json,md}'],
       },
     }),
   ],
