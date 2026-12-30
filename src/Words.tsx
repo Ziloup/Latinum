@@ -1,9 +1,7 @@
 import { useMemo, useState } from 'react';
 import { actions, useStore } from './store';
-import { ThemeToggle } from './theme';
 
 interface WordsProps {
-  onBack: () => void;
   onOpenSentence: (textId: string, sentenceIdx: number) => void;
 }
 
@@ -21,7 +19,7 @@ function exportCsv(rows: { form: string; lemma: string; pos: string; gloss: stri
   URL.revokeObjectURL(url);
 }
 
-export default function Words({ onBack, onOpenSentence }: WordsProps) {
+export default function Words({ onOpenSentence }: WordsProps) {
   const { words } = useStore();
   const [textFilter, setTextFilter] = useState('all');
   const [levelFilter, setLevelFilter] = useState('all');
@@ -43,15 +41,8 @@ export default function Words({ onBack, onOpenSentence }: WordsProps) {
   );
 
   return (
-    <main className="app-main wide">
-      <header className="screen-header">
-        <div className="screen-header-row">
-          <button className="linklike" onClick={onBack}>← Bibliothek</button>
-          <ThemeToggle />
-        </div>
-        <h1>Wortliste</h1>
-        <p className="subtitle">{filtered.length} von {words.length} gespeicherten Wörtern</p>
-      </header>
+    <div className="words-popup">
+      <p className="subtitle">{filtered.length} von {words.length} gespeicherten Wörtern</p>
 
       <div className="filters">
         <label>
@@ -108,6 +99,6 @@ export default function Words({ onBack, onOpenSentence }: WordsProps) {
           </table>
         </div>
       )}
-    </main>
+    </div>
   );
 }
