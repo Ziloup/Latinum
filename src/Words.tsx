@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { actions, useStore } from './store';
+import { ThemeToggle } from './theme';
 
 interface WordsProps {
   onBack: () => void;
@@ -44,7 +45,10 @@ export default function Words({ onBack, onOpenSentence }: WordsProps) {
   return (
     <main className="app-main wide">
       <header className="screen-header">
-        <button className="linklike" onClick={onBack}>← Bibliothek</button>
+        <div className="screen-header-row">
+          <button className="linklike" onClick={onBack}>← Bibliothek</button>
+          <ThemeToggle />
+        </div>
         <h1>Wortliste</h1>
         <p className="subtitle">{filtered.length} von {words.length} gespeicherten Wörtern</p>
       </header>
@@ -79,28 +83,30 @@ export default function Words({ onBack, onOpenSentence }: WordsProps) {
       {filtered.length === 0 ? (
         <p>Noch keine Wörter gespeichert. Öffne einen Text, klicke ein Wort an und wähle „Wort zur Wortliste“.</p>
       ) : (
-        <table className="word-table">
-          <thead>
-            <tr><th>Form</th><th>Lemma</th><th>Wordart</th><th>Bedeutung</th><th>Text / Satz</th><th></th></tr>
-          </thead>
-          <tbody>
-            {filtered.map((w) => (
-              <tr key={w.id}>
-                <td>{w.form}</td>
-                <td>{w.lemma}</td>
-                <td>{w.pos}</td>
-                <td>{w.gloss}</td>
-                <td>
-                  <button className="linklike" onClick={() => onOpenSentence(w.textId, w.sentenceIdx)}>
-                    {w.textTitle} · {w.sentenceId}
-                  </button>
-                  <div className="sentence-quote">{w.sentenceText}</div>
-                </td>
-                <td><button className="linklike" onClick={() => actions.removeWord(w.id)}>Entfernen</button></td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+        <div className="table-scroll">
+          <table className="word-table">
+            <thead>
+              <tr><th>Form</th><th>Lemma</th><th>Wordart</th><th>Bedeutung</th><th>Text / Satz</th><th></th></tr>
+            </thead>
+            <tbody>
+              {filtered.map((w) => (
+                <tr key={w.id}>
+                  <td>{w.form}</td>
+                  <td>{w.lemma}</td>
+                  <td>{w.pos}</td>
+                  <td>{w.gloss}</td>
+                  <td>
+                    <button className="linklike" onClick={() => onOpenSentence(w.textId, w.sentenceIdx)}>
+                      {w.textTitle} · {w.sentenceId}
+                    </button>
+                    <div className="sentence-quote">{w.sentenceText}</div>
+                  </td>
+                  <td><button className="linklike" onClick={() => actions.removeWord(w.id)}>Entfernen</button></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
     </main>
   );

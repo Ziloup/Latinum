@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { loadEssays, type DeSentence, type LatinToken, type LinkRel, type Paradigm, type TextContent } from './content';
 import { actions, bookmarkId, useStore, wordId } from './store';
+import { ThemeToggle } from './theme';
 
 interface ReaderProps {
   content: TextContent;
@@ -218,13 +219,14 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
 
   return (
     <div className="reader">
-      <header className="topbar">
+      <header className="topbar reader-topbar">
         <button className="linklike" onClick={onBack}>← Bibliothek</button>
         <div className="topbar-title">
           <strong>{content.manifest.title}</strong>
           <span className="badge">{content.manifest.levelLabelDe}</span>
         </div>
         <div className="topbar-actions">
+          <ThemeToggle />
           <button className={settings.macrons ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('macrons', !settings.macrons)} title="Makron ein-/ausblenden">Ā</button>
           <button className={settings.parallel ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('parallel', !settings.parallel)} title="Parallelansicht">DE</button>
           <button className={settings.connected ? 'toggle active' : 'toggle'} onClick={() => actions.setSetting('connected', !settings.connected)} title="Verknüpfte Wörter hervorheben">Bezüge</button>
@@ -249,7 +251,7 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
           </p>
         )}
 
-        <section className="card sentence-card">
+        <section className="card sentence-card latin-card">
           <p className="sentence latin">
             {sentence.tokens.map((t) => (
               <button
@@ -276,7 +278,7 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
         </section>
 
         {settings.parallel && (
-          <section className="card sentence-card german">
+          <section className="card sentence-card german german-card">
             {deSentences.map((d) => (
               <p className="sentence" key={d.id}>
                 {d.tokens.map((t) => (

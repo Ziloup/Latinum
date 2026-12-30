@@ -1,4 +1,5 @@
 import { actions, useStore } from './store';
+import { ThemeToggle } from './theme';
 
 interface BookmarksProps {
   onBack: () => void;
@@ -11,7 +12,10 @@ export default function Bookmarks({ onBack, onOpenSentence }: BookmarksProps) {
   return (
     <main className="app-main">
       <header className="screen-header">
-        <button className="linklike" onClick={onBack}>← Bibliothek</button>
+        <div className="screen-header-row">
+          <button className="linklike" onClick={onBack}>← Bibliothek</button>
+          <ThemeToggle />
+        </div>
         <h1>Lesezeichen</h1>
         <p className="subtitle">{bookmarks.length} gespeicherte Sätze</p>
       </header>

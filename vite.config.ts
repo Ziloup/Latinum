@@ -13,8 +13,8 @@ export default defineConfig({
         short_name: 'Latinum',
         description: 'Lateinische Klassiker Satz für Satz lesen: Wort für Wort Bedeutung, Form und Übersetzung.',
         lang: 'de',
-        theme_color: '#7b1e1e',
-        background_color: '#faf7f2',
+        theme_color: '#090d12',
+        background_color: '#090d12',
         display: 'standalone',
         start_url: '/',
         icons: [
