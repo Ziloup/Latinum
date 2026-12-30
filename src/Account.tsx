@@ -5,7 +5,9 @@ import { supabase, supabaseConfigured } from './supabase';
 
 export default function Account() {
   const session = useSession();
+  const [identifier, setIdentifier] = useState('');
   const [email, setEmail] = useState('');
+  const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
   const [message, setMessage] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -34,19 +36,49 @@ export default function Account() {
     setMessage(error ? error.message : okMessage);
   };
 
+  const resolveEmail = async (): Promise<string | null> => {
+    const id = identifier.trim();
+    if (id.includes('@')) return id;
+    const { data, error } = await supabase!.rpc('get_email_by_username', { p_username: id });
+    if (error || !data) return null;
+    return data as string;
+  };
+
   if (!session) {
     return (
       <section className="card account">
         <h2>Konto &amp; Sync</h2>
-        <p>Ein Konto mit E-Mail + Passwort — Wortliste, Lesezeichen und Fortschritt werden synchronisiert.</p>
+        <p>
+          Optional: Ein Konto mit Benutzername + Passwort — Wortliste, Lesezeichen und
+          Fortschritt werden synchronisiert. Ohne Konto bleiben alle Daten lokal im Browser.
+        </p>
         <form
           className="account-form"
-          onSubmit={(e) => {
+          onSubmit={async (e) => {
             e.preventDefault();
-            void run(() => supabase!.auth.signInWithPassword({ email, password }), 'Angemeldet');
+            setBusy(true);
+            setMessage(null);
+            const resolved = await resolveEmail();
+            if (!resolved) {
+              setBusy(false);
+              setMessage('Benutzername nicht gefunden');
+              return;
+            }
+            const { error } = await supabase!.auth.signInWithPassword({
+              email: resolved,
+              password,
+            });
+            setBusy(false);
+            setMessage(error ? error.message : 'Angemeldet');
           }}
         >
-          <input type="email" required placeholder="E-Mail" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <input
+            type="text"
+            required
+            placeholder="E-Mail oder Benutzername"
+            value={identifier}
+            onChange={(e) => setIdentifier(e.target.value)}
+          />
           <input
             type="password"
             required
@@ -55,17 +87,37 @@ export default function Account() {
             onChange={(e) => setPassword(e.target.value)}
           />
           <button className="read-button" disabled={busy} type="submit">Anmelden</button>
-          <button
-            className="linklike"
-            type="button"
-            disabled={busy}
-            onClick={() =>
-              void run(
-                () => supabase!.auth.signUp({ email, password }),
-                'Registriert — falls nötig bitte E-Mail bestätigen',
-              )
-            }
-          >
+        </form>
+        <form
+          className="account-form"
+          onSubmit={(e) => {
+            e.preventDefault();
+            void run(
+              () =>
+                supabase!.auth.signUp({
+                  email,
+                  password,
+                  options: { data: { username: username.trim() || null } },
+                }),
+              'Registriert — falls nötig bitte E-Mail bestätigen',
+            );
+          }}
+        >
+          <input type="email" required placeholder="E-Mail" value={email} onChange={(e) => setEmail(e.target.value)} />
+          <input
+            type="text"
+            placeholder="Benutzername (optional)"
+            value={username}
+            onChange={(e) => setUsername(e.target.value)}
+          />
+          <input
+            type="password"
+            required
+            placeholder="Passwort"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+          />
+          <button className="linklike" disabled={busy} type="submit">
             Registrieren
           </button>
         </form>
