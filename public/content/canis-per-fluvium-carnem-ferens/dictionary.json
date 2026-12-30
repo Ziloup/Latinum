@@ -1,0 +1,1699 @@
+{
+  "lemmaCount": 39,
+  "lemmas": {
+    "canis": {
+      "pos": "noun",
+      "forms": "canis, canis, m. (3. Dekl.)",
+      "gloss": "Hund",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "canis",
+            "canes"
+          ],
+          [
+            "Genitiv",
+            "canis",
+            "canum"
+          ],
+          [
+            "Dativ",
+            "cani",
+            "canibus"
+          ],
+          [
+            "Akkusativ",
+            "canem",
+            "canes"
+          ],
+          [
+            "Ablativ",
+            "cane",
+            "canibus"
+          ],
+          [
+            "Vokativ",
+            "canis",
+            "canes"
+          ]
+        ]
+      }
+    },
+    "per": {
+      "pos": "prep",
+      "forms": "per (+ Akk.)",
+      "gloss": "durch, über",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "flumen": {
+      "pos": "noun",
+      "forms": "flumen, fluminis, n. (3. Dekl.); Titelvariante fluvium",
+      "gloss": "Fluss",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "flumen",
+            "flumina"
+          ],
+          [
+            "Genitiv",
+            "fluminis",
+            "fluminum"
+          ],
+          [
+            "Dativ",
+            "flumini",
+            "fluminibus"
+          ],
+          [
+            "Akkusativ",
+            "flumen",
+            "flumina"
+          ],
+          [
+            "Ablativ",
+            "flumine",
+            "fluminibus"
+          ],
+          [
+            "Vokativ",
+            "flumen",
+            "flumina"
+          ]
+        ]
+      }
+    },
+    "caro": {
+      "pos": "noun",
+      "forms": "caro, carnis, f. (3. Dekl.)",
+      "gloss": "Fleisch",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "caro",
+            "carnes"
+          ],
+          [
+            "Genitiv",
+            "carnis",
+            "carnum"
+          ],
+          [
+            "Dativ",
+            "carni",
+            "carnibus"
+          ],
+          [
+            "Akkusativ",
+            "carnem",
+            "carnes"
+          ],
+          [
+            "Ablativ",
+            "carne",
+            "carnibus"
+          ],
+          [
+            "Vokativ",
+            "caro",
+            "carnes"
+          ]
+        ]
+      }
+    },
+    "cum": {
+      "pos": "conj",
+      "forms": "cum (+ Konjunktiv)",
+      "gloss": "während, als (mit Konjunktiv)",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "fero": {
+      "pos": "verb",
+      "forms": "fero, ferre, tuli, latum (unregelm.)",
+      "gloss": "tragen, bringen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (unregelmäßig: fero)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "fero",
+            "ferebam",
+            "tuli"
+          ],
+          [
+            "2. Sg.",
+            "fers",
+            "ferebas",
+            "tulisti"
+          ],
+          [
+            "3. Sg.",
+            "fert",
+            "ferebat",
+            "tulit"
+          ],
+          [
+            "1. Pl.",
+            "ferimus",
+            "ferebamus",
+            "tulimus"
+          ],
+          [
+            "2. Pl.",
+            "feritis",
+            "ferebatis",
+            "tulistis"
+          ],
+          [
+            "3. Pl.",
+            "ferunt",
+            "ferebant",
+            "tulerunt"
+          ]
+        ]
+      }
+    },
+    "nato": {
+      "pos": "verb",
+      "forms": "nato, natare, natavi, natatum (1. Konj.)",
+      "gloss": "schwimmen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "nato",
+            "natabam",
+            "natavi"
+          ],
+          [
+            "2. Sg.",
+            "natas",
+            "natabas",
+            "natavisti"
+          ],
+          [
+            "3. Sg.",
+            "natat",
+            "natabat",
+            "natavit"
+          ],
+          [
+            "1. Pl.",
+            "natamus",
+            "natabamus",
+            "natavimus"
+          ],
+          [
+            "2. Pl.",
+            "natatis",
+            "natabatis",
+            "natavistis"
+          ],
+          [
+            "3. Pl.",
+            "natant",
+            "natabant",
+            "nataverunt"
+          ]
+        ]
+      }
+    },
+    "lympha": {
+      "pos": "noun",
+      "forms": "lympha, -ae, f. (1. Dekl., poet.)",
+      "gloss": "Wasser (poetisch)",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "lympha",
+            "lymphae"
+          ],
+          [
+            "Genitiv",
+            "lymphae",
+            "lympharum"
+          ],
+          [
+            "Dativ",
+            "lymphae",
+            "lymphis"
+          ],
+          [
+            "Akkusativ",
+            "lympham",
+            "lymphas"
+          ],
+          [
+            "Ablativ",
+            "lympha",
+            "lymphis"
+          ],
+          [
+            "Vokativ",
+            "lympha",
+            "lymphae"
+          ]
+        ]
+      }
+    },
+    "in": {
+      "pos": "prep",
+      "forms": "in (+ Abl. oder Akk.)",
+      "gloss": "in, im (Abl.: wo); in + Akk.: nach, gegen",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "speculum": {
+      "pos": "noun",
+      "forms": "speculum, -i, n. (2. Dekl.)",
+      "gloss": "Spiegel",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "speculum",
+            "specula"
+          ],
+          [
+            "Genitiv",
+            "speculi",
+            "speculorum"
+          ],
+          [
+            "Dativ",
+            "speculo",
+            "speculis"
+          ],
+          [
+            "Akkusativ",
+            "speculum",
+            "specula"
+          ],
+          [
+            "Ablativ",
+            "speculo",
+            "speculis"
+          ],
+          [
+            "Vokativ",
+            "speculum",
+            "specula"
+          ]
+        ]
+      }
+    },
+    "video": {
+      "pos": "verb",
+      "forms": "video, videre, vidi, visum (2. Konj.)",
+      "gloss": "sehen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "video",
+            "videbam",
+            "vidi"
+          ],
+          [
+            "2. Sg.",
+            "vides",
+            "videbas",
+            "vidisti"
+          ],
+          [
+            "3. Sg.",
+            "videt",
+            "videbat",
+            "vidit"
+          ],
+          [
+            "1. Pl.",
+            "videmus",
+            "videbamus",
+            "vidimus"
+          ],
+          [
+            "2. Pl.",
+            "videtis",
+            "videbatis",
+            "vidistis"
+          ],
+          [
+            "3. Pl.",
+            "vident",
+            "videbant",
+            "viderunt"
+          ]
+        ]
+      }
+    },
+    "simulacrum": {
+      "pos": "noun",
+      "forms": "simulacrum, -i, n. (2. Dekl.)",
+      "gloss": "Bild, Abbild, Schein",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "simulacrum",
+            "simulacra"
+          ],
+          [
+            "Genitiv",
+            "simulacri",
+            "simulacrorum"
+          ],
+          [
+            "Dativ",
+            "simulacro",
+            "simulacris"
+          ],
+          [
+            "Akkusativ",
+            "simulacrum",
+            "simulacra"
+          ],
+          [
+            "Ablativ",
+            "simulacro",
+            "simulacris"
+          ],
+          [
+            "Vokativ",
+            "simulacrum",
+            "simulacra"
+          ]
+        ]
+      }
+    },
+    "suus": {
+      "pos": "adj",
+      "forms": "suus, -a, -um (A-Dekl.); Vok. Sg. m. sue",
+      "gloss": "sein, seine (3. Pers.)",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Adjektiv)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "suus",
+            "sua",
+            "suum",
+            "sui",
+            "suae",
+            "sua"
+          ],
+          [
+            "Genitiv",
+            "sui",
+            "suae",
+            "sui",
+            "suorum",
+            "suarum",
+            "suorum"
+          ],
+          [
+            "Dativ",
+            "suo",
+            "suae",
+            "suo",
+            "suis",
+            "suis",
+            "suis"
+          ],
+          [
+            "Akkusativ",
+            "suum",
+            "suam",
+            "suum",
+            "suos",
+            "suas",
+            "sua"
+          ],
+          [
+            "Ablativ",
+            "suo",
+            "sua",
+            "suo",
+            "suis",
+            "suis",
+            "suis"
+          ],
+          [
+            "Vokativ",
+            "sue",
+            "sua",
+            "suum",
+            "sui",
+            "suae",
+            "sua"
+          ]
+        ]
+      }
+    },
+    "alius": {
+      "pos": "pronoun",
+      "forms": "alius, alia, aliud; Gen. alterius, Dat. alteri",
+      "gloss": "ein ander(e)r, sonstiger",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Pronomen)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "alius",
+            "alia",
+            "aliud",
+            "alii",
+            "aliae",
+            "alia"
+          ],
+          [
+            "Genitiv",
+            "alterius",
+            "alterius",
+            "alterius",
+            "aliorum",
+            "aliarum",
+            "aliorum"
+          ],
+          [
+            "Dativ",
+            "alteri",
+            "alteri",
+            "alteri",
+            "aliis",
+            "aliis",
+            "aliis"
+          ],
+          [
+            "Akkusativ",
+            "alium",
+            "aliam",
+            "aliud",
+            "alios",
+            "alias",
+            "alia"
+          ],
+          [
+            "Ablativ",
+            "alio",
+            "alia",
+            "alio",
+            "aliis",
+            "aliis",
+            "aliis"
+          ],
+          [
+            "Vokativ",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        ]
+      }
+    },
+    "praeda": {
+      "pos": "noun",
+      "forms": "praeda, -ae, f. (1. Dekl.)",
+      "gloss": "Beute, Raub",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "praeda",
+            "praedae"
+          ],
+          [
+            "Genitiv",
+            "praedae",
+            "praedarum"
+          ],
+          [
+            "Dativ",
+            "praedae",
+            "praedis"
+          ],
+          [
+            "Akkusativ",
+            "praedam",
+            "praedas"
+          ],
+          [
+            "Ablativ",
+            "praeda",
+            "praedis"
+          ],
+          [
+            "Vokativ",
+            "praeda",
+            "praedae"
+          ]
+        ]
+      }
+    },
+    "ab": {
+      "pos": "prep",
+      "forms": "ab / a (+ Abl.)",
+      "gloss": "von",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "alter": {
+      "pos": "pronoun",
+      "forms": "alter, altera, alterum; Gen. alterius, Dat. alteri",
+      "gloss": "ein ander(e)r (von zweien)",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Pronomen)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "alter",
+            "altera",
+            "alterum",
+            "alteri",
+            "alterae",
+            "altera"
+          ],
+          [
+            "Genitiv",
+            "alterius",
+            "alterius",
+            "alterius",
+            "alterorum",
+            "alterarum",
+            "alterorum"
+          ],
+          [
+            "Dativ",
+            "alteri",
+            "alteri",
+            "alteri",
+            "alteris",
+            "alteris",
+            "alteris"
+          ],
+          [
+            "Akkusativ",
+            "alterum",
+            "altera",
+            "alterum",
+            "alteros",
+            "alteras",
+            "altera"
+          ],
+          [
+            "Ablativ",
+            "altero",
+            "altera",
+            "altero",
+            "alteris",
+            "alteris",
+            "alteris"
+          ],
+          [
+            "Vokativ",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        ]
+      }
+    },
+    "eripio": {
+      "pos": "verb",
+      "forms": "eripio, eripere, eripui, ereptum (Mischkonj.)",
+      "gloss": "entreisen, rauben",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "eripio",
+            "eripiebam",
+            "eripui"
+          ],
+          [
+            "2. Sg.",
+            "eripis",
+            "eripiebas",
+            "eripuisti"
+          ],
+          [
+            "3. Sg.",
+            "eripit",
+            "eripiebat",
+            "eripuit"
+          ],
+          [
+            "1. Pl.",
+            "eripimus",
+            "eripiebamus",
+            "eripuimus"
+          ],
+          [
+            "2. Pl.",
+            "eripitis",
+            "eripiebatis",
+            "eripuistis"
+          ],
+          [
+            "3. Pl.",
+            "eripiunt",
+            "eripiebant",
+            "eripuerunt"
+          ]
+        ]
+      }
+    },
+    "volo": {
+      "pos": "verb",
+      "forms": "volo, velle, volui (unregelm.)",
+      "gloss": "wollen, wünschen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (unregelmäßig: volo)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "volo",
+            "volebam",
+            "volui"
+          ],
+          [
+            "2. Sg.",
+            "vis",
+            "volebas",
+            "voluisti"
+          ],
+          [
+            "3. Sg.",
+            "vult",
+            "volebat",
+            "voluit"
+          ],
+          [
+            "1. Pl.",
+            "volumus",
+            "volebamus",
+            "voluimus"
+          ],
+          [
+            "2. Pl.",
+            "vultis",
+            "volebatis",
+            "voluistis"
+          ],
+          [
+            "3. Pl.",
+            "volunt",
+            "volebant",
+            "voluerunt"
+          ]
+        ]
+      }
+    },
+    "teneo": {
+      "pos": "verb",
+      "forms": "teneo, tenere, tenui, tentum (2. Konj.)",
+      "gloss": "halten",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "teneo",
+            "tenebam",
+            "tenui"
+          ],
+          [
+            "2. Sg.",
+            "tenes",
+            "tenebas",
+            "tenuisti"
+          ],
+          [
+            "3. Sg.",
+            "tenet",
+            "tenebat",
+            "tenuit"
+          ],
+          [
+            "1. Pl.",
+            "tenemus",
+            "tenebamus",
+            "tenuimus"
+          ],
+          [
+            "2. Pl.",
+            "tenetis",
+            "tenebatis",
+            "tenuistis"
+          ],
+          [
+            "3. Pl.",
+            "tenent",
+            "tenebant",
+            "tenuerunt"
+          ]
+        ]
+      }
+    },
+    "os": {
+      "pos": "noun",
+      "forms": "os, ossis, n. (3. Dekl.; Abl. Sg. ore)",
+      "gloss": "Mund; auch Knochen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "os",
+            "ossa"
+          ],
+          [
+            "Genitiv",
+            "ossis",
+            "ossum"
+          ],
+          [
+            "Dativ",
+            "ossi",
+            "ossibus"
+          ],
+          [
+            "Akkusativ",
+            "os",
+            "ossa"
+          ],
+          [
+            "Ablativ",
+            "ore",
+            "ossibus"
+          ],
+          [
+            "Vokativ",
+            "os",
+            "ossa"
+          ]
+        ],
+        "note": "Abl. Sg. ore (unregelmäßig)."
+      }
+    },
+    "dimitto": {
+      "pos": "verb",
+      "forms": "dimitto, dimittere, dimisi, dimissum (3. Konj.)",
+      "gloss": "fallen lassen, entlassen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "dimitto",
+            "dimittebam",
+            "dimisi"
+          ],
+          [
+            "2. Sg.",
+            "dimittis",
+            "dimittebas",
+            "dimisisti"
+          ],
+          [
+            "3. Sg.",
+            "dimittit",
+            "dimittebat",
+            "dimisit"
+          ],
+          [
+            "1. Pl.",
+            "dimittimus",
+            "dimittebamus",
+            "dimisimus"
+          ],
+          [
+            "2. Pl.",
+            "dimittitis",
+            "dimittebatis",
+            "dimisistis"
+          ],
+          [
+            "3. Pl.",
+            "dimittunt",
+            "dimittebant",
+            "dimiserunt"
+          ]
+        ]
+      }
+    },
+    "cibus": {
+      "pos": "noun",
+      "forms": "cibus, -i, m. (2. Dekl.)",
+      "gloss": "Futter, Speise",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "cibus",
+            "cibi"
+          ],
+          [
+            "Genitiv",
+            "cibi",
+            "ciborum"
+          ],
+          [
+            "Dativ",
+            "cibo",
+            "cibis"
+          ],
+          [
+            "Akkusativ",
+            "cibum",
+            "cibos"
+          ],
+          [
+            "Ablativ",
+            "cibo",
+            "cibis"
+          ],
+          [
+            "Vokativ",
+            "cibe",
+            "cibi"
+          ]
+        ]
+      }
+    },
+    "nec": {
+      "pos": "conj",
+      "forms": "nec",
+      "gloss": "und nicht, auch nicht",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "peto": {
+      "pos": "verb",
+      "forms": "peto, petere, petivi, petitum (3. Konj.)",
+      "gloss": "erstreben, suchen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "peto",
+            "petebam",
+            "petivi"
+          ],
+          [
+            "2. Sg.",
+            "petis",
+            "petebas",
+            "petivisti"
+          ],
+          [
+            "3. Sg.",
+            "petit",
+            "petebat",
+            "petivit"
+          ],
+          [
+            "1. Pl.",
+            "petimus",
+            "petebamus",
+            "petivimus"
+          ],
+          [
+            "2. Pl.",
+            "petitis",
+            "petebatis",
+            "petivistis"
+          ],
+          [
+            "3. Pl.",
+            "petunt",
+            "petebant",
+            "petiverunt"
+          ]
+        ]
+      }
+    },
+    "possum": {
+      "pos": "verb",
+      "forms": "possum, posse, potui (unregelm.)",
+      "gloss": "können",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (unregelmäßig: possum)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "possum",
+            "poteram",
+            "potui"
+          ],
+          [
+            "2. Sg.",
+            "potes",
+            "poteras",
+            "potuisti"
+          ],
+          [
+            "3. Sg.",
+            "potest",
+            "poterat",
+            "potuit"
+          ],
+          [
+            "1. Pl.",
+            "possumus",
+            "poteramus",
+            "potuimus"
+          ],
+          [
+            "2. Pl.",
+            "potestis",
+            "poteratis",
+            "potuistis"
+          ],
+          [
+            "3. Pl.",
+            "possunt",
+            "poterant",
+            "potuerunt"
+          ]
+        ]
+      }
+    },
+    "adeo": {
+      "pos": "adv",
+      "forms": "adeo",
+      "gloss": "selbst, sogar, so sehr",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "adtingo": {
+      "pos": "verb",
+      "forms": "adtingo, adtingere (3. Konj.)",
+      "gloss": "berühren, erreichen",
+      "paradigm": {
+        "kind": "flag",
+        "title": "Flexion",
+        "note": "Perfektstamm unsicher — Paradigma wird manuell geprüft."
+      }
+    },
+    "amitto": {
+      "pos": "verb",
+      "forms": "amitto, amittere, amisi, amissum (3. Konj.)",
+      "gloss": "verlieren, aufgeben",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "amitto",
+            "amittebam",
+            "amisi"
+          ],
+          [
+            "2. Sg.",
+            "amittis",
+            "amittebas",
+            "amisisti"
+          ],
+          [
+            "3. Sg.",
+            "amittit",
+            "amittebat",
+            "amisit"
+          ],
+          [
+            "1. Pl.",
+            "amittimus",
+            "amittebamus",
+            "amisimus"
+          ],
+          [
+            "2. Pl.",
+            "amittitis",
+            "amittebatis",
+            "amisistis"
+          ],
+          [
+            "3. Pl.",
+            "amittunt",
+            "amittebant",
+            "amiserunt"
+          ]
+        ]
+      }
+    },
+    "merito": {
+      "pos": "adv",
+      "forms": "merito",
+      "gloss": "zu Recht, verdientermaßen",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "proprius": {
+      "pos": "adj",
+      "forms": "proprius, -a, -um (A-Dekl.)",
+      "gloss": "eigen, rechtmäßig",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Adjektiv)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "proprius",
+            "propria",
+            "proprium",
+            "proprii",
+            "propriae",
+            "propria"
+          ],
+          [
+            "Genitiv",
+            "proprii",
+            "propriae",
+            "proprii",
+            "propriorum",
+            "propriarum",
+            "propriorum"
+          ],
+          [
+            "Dativ",
+            "proprio",
+            "propriae",
+            "proprio",
+            "propriis",
+            "propriis",
+            "propriis"
+          ],
+          [
+            "Akkusativ",
+            "proprium",
+            "propriam",
+            "proprium",
+            "proprios",
+            "proprias",
+            "propria"
+          ],
+          [
+            "Ablativ",
+            "proprio",
+            "propria",
+            "proprio",
+            "propriis",
+            "propriis",
+            "propriis"
+          ],
+          [
+            "Vokativ",
+            "proprie",
+            "propria",
+            "proprium",
+            "proprii",
+            "propriae",
+            "propria"
+          ]
+        ]
+      }
+    },
+    "qui": {
+      "pos": "pronoun",
+      "forms": "qui, quae, quod (Relativpronomen)",
+      "gloss": "der, die, das (relativ)",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Pronomen)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "qui",
+            "quae",
+            "quod",
+            "qui",
+            "quae",
+            "quae"
+          ],
+          [
+            "Genitiv",
+            "cuius",
+            "cuius",
+            "cuius",
+            "quorum",
+            "quarum",
+            "quorum"
+          ],
+          [
+            "Dativ",
+            "cui",
+            "cui",
+            "cui",
+            "quibus",
+            "quibus",
+            "quibus"
+          ],
+          [
+            "Akkusativ",
+            "quem",
+            "quam",
+            "quod",
+            "quos",
+            "quas",
+            "quae"
+          ],
+          [
+            "Ablativ",
+            "quo",
+            "qua",
+            "quo",
+            "quibus",
+            "quibus",
+            "quibus"
+          ],
+          [
+            "Vokativ",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        ]
+      }
+    },
+    "alienus": {
+      "pos": "adj",
+      "forms": "alienus, -a, -um (A-Dekl.)",
+      "gloss": "fremd, ander(e)s",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Adjektiv)",
+        "columns": [
+          "Kasus",
+          "Sg. m",
+          "Sg. f",
+          "Sg. n",
+          "Pl. m",
+          "Pl. f",
+          "Pl. n"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "alienus",
+            "aliena",
+            "alienum",
+            "alieni",
+            "alienae",
+            "aliena"
+          ],
+          [
+            "Genitiv",
+            "alieni",
+            "alienae",
+            "alieni",
+            "alienorum",
+            "alienarum",
+            "alienorum"
+          ],
+          [
+            "Dativ",
+            "alieno",
+            "alienae",
+            "alieno",
+            "alienis",
+            "alienis",
+            "alienis"
+          ],
+          [
+            "Akkusativ",
+            "alienum",
+            "alienam",
+            "alienum",
+            "alienos",
+            "alienas",
+            "aliena"
+          ],
+          [
+            "Ablativ",
+            "alieno",
+            "aliena",
+            "alieno",
+            "alienis",
+            "alienis",
+            "alienis"
+          ],
+          [
+            "Vokativ",
+            "aliene",
+            "aliena",
+            "alienum",
+            "alieni",
+            "alienae",
+            "aliena"
+          ]
+        ]
+      }
+    },
+    "et": {
+      "pos": "conj",
+      "forms": "et",
+      "gloss": "und",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "decipio": {
+      "pos": "verb",
+      "forms": "decipio, decipere, decepi, deceptum (Mischkonj.)",
+      "gloss": "täuschen, truncken",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "decipio",
+            "decipiebam",
+            "decepi"
+          ],
+          [
+            "2. Sg.",
+            "decipis",
+            "decipiebas",
+            "decepisti"
+          ],
+          [
+            "3. Sg.",
+            "decipit",
+            "decipiebat",
+            "decepit"
+          ],
+          [
+            "1. Pl.",
+            "decipimus",
+            "decipiebamus",
+            "decepimus"
+          ],
+          [
+            "2. Pl.",
+            "decipitis",
+            "decipiebatis",
+            "decepistis"
+          ],
+          [
+            "3. Pl.",
+            "decipiunt",
+            "decipiebant",
+            "deceperunt"
+          ]
+        ]
+      }
+    },
+    "aviditas": {
+      "pos": "noun",
+      "forms": "aviditas, aviditatis, f. (3. Dekl.)",
+      "gloss": "Gier, Habgier",
+      "paradigm": {
+        "kind": "table",
+        "title": "Deklination (Substantiv)",
+        "columns": [
+          "Kasus",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "aviditas",
+            "aviditates"
+          ],
+          [
+            "Genitiv",
+            "aviditatis",
+            "aviditatum"
+          ],
+          [
+            "Dativ",
+            "aviditati",
+            "aviditatibus"
+          ],
+          [
+            "Akkusativ",
+            "aviditatem",
+            "aviditates"
+          ],
+          [
+            "Ablativ",
+            "aviditate",
+            "aviditatibus"
+          ],
+          [
+            "Vokativ",
+            "aviditas",
+            "aviditates"
+          ]
+        ]
+      }
+    },
+    "verum": {
+      "pos": "adv",
+      "forms": "verum",
+      "gloss": "allerdings, aber; wirklich",
+      "paradigm": {
+        "kind": "none",
+        "title": "Flexion",
+        "note": "Unveränderliches Wort — keine Flexionstabelle."
+      }
+    },
+    "puto": {
+      "pos": "verb",
+      "forms": "puto, putare, putavi, putatum (1. Konj.)",
+      "gloss": "glauben, meinen, rechnen",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "puto",
+            "putabam",
+            "putavi"
+          ],
+          [
+            "2. Sg.",
+            "putas",
+            "putabas",
+            "putavisti"
+          ],
+          [
+            "3. Sg.",
+            "putat",
+            "putabat",
+            "putavit"
+          ],
+          [
+            "1. Pl.",
+            "putamus",
+            "putabamus",
+            "putavimus"
+          ],
+          [
+            "2. Pl.",
+            "putatis",
+            "putabatis",
+            "putavistis"
+          ],
+          [
+            "3. Pl.",
+            "putant",
+            "putabant",
+            "putaverunt"
+          ]
+        ]
+      }
+    },
+    "adpeto": {
+      "pos": "verb",
+      "forms": "adpeto, adpetere, adpetivi, adpetitum (3. Konj.)",
+      "gloss": "begehren, erstreben",
+      "paradigm": {
+        "kind": "table",
+        "title": "Konjugation (Aktiv)",
+        "columns": [
+          "Person",
+          "Präsens",
+          "Imperfekt",
+          "Perfekt"
+        ],
+        "rows": [
+          [
+            "1. Sg.",
+            "adpeto",
+            "adpetebam",
+            "adpetivi"
+          ],
+          [
+            "2. Sg.",
+            "adpetis",
+            "adpetebas",
+            "adpetivisti"
+          ],
+          [
+            "3. Sg.",
+            "adpetit",
+            "adpetebat",
+            "adpetivit"
+          ],
+          [
+            "1. Pl.",
+            "adpetimus",
+            "adpetebamus",
+            "adpetivimus"
+          ],
+          [
+            "2. Pl.",
+            "adpetitis",
+            "adpetebatis",
+            "adpetivistis"
+          ],
+          [
+            "3. Pl.",
+            "adpetunt",
+            "adpetebant",
+            "adpetiverunt"
+          ]
+        ]
+      }
+    }
+  }
+}
