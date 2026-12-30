@@ -180,7 +180,11 @@ export function activateSync(session: Session) {
     onProgress: (textId, p) => void upsertProgress(userId, textId, p),
     onSettings: (s) => void upsertSettings(userId, s),
   });
-  void supabase.from('profiles').upsert({ id: userId, email: session.user.email ?? null }, { onConflict: 'id' });
+  const username = (session.user.user_metadata?.username as string | undefined) ?? null;
+  void supabase.from('profiles').upsert(
+    { id: userId, email: session.user.email ?? null, username },
+    { onConflict: 'id' },
+  );
   void pull(userId);
 }
 

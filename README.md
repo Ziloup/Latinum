@@ -7,7 +7,7 @@ parallel views. German UI first; Latin text is language-independent.
 ## Stack: 
 
 React 18 + TypeScript + Vite, PWA via `vite-plugin-pwa` (offline app shell + text JSON).
-Plain CSS, serif-first calm theme. Supabase auth/data comes in a later milestone;
+Plain CSS, serif-first calm theme. Optional Supabase auth/data for sync;
 text content is static JSON, versioned in this repo.
 
 ## Commands
@@ -29,9 +29,11 @@ npm run icons           # regenerate PWA icons
 - Milestone 2 (learning layer): connected-word highlighting (adj-noun, subj-verb,
   prep-obj), per-word saving with global word list, filters and CSV export,
   reading progress, sentence bookmarks with notes, context essays.
-- Account & sync: Supabase Auth (email + password, single user) with local-first
-  storage. When signed in, changes are pushed to Supabase and server data is
-  merged on login / via "Jetzt synchronisieren".
+- Account & sync (optional): Supabase Auth with email + password or username +
+  password (single user) with local-first storage. Without an account, word
+  list, bookmarks, progress and settings are stored locally in the browser.
+  When signed in, changes are pushed to Supabase and server data is merged on
+  login / via "Jetzt synchronisieren".
 - See [CONTENT.md](CONTENT.md) for the content schema, sources and curation decisions.
 
 ## Supabase setup
@@ -44,4 +46,6 @@ row level security scoped to `auth.uid()`.
    `VITE_SUPABASE_ANON_KEY` from your Supabase project (Project Settings → API).
    `.env.local` is gitignored — never commit credentials (this repo is public).
 2. Without these values the app works fully local-first and shows a setup note
-   on the home screen; with them you can register/sign in under "Konto & Sync".
+   on the home screen; with them you can register/sign in under "Konto & Sync"
+   using email or username + password. Login is entirely optional — without an
+   account, word list, bookmarks and progress are stored locally in the browser.
