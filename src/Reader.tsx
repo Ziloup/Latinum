@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { loadEssays, type DeSentence, type LatinToken, type LinkRel, type TextContent } from './content';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { loadEssays, type DeSentence, type LatinToken, type LinkRel, type Paradigm, type TextContent } from './content';
 import { actions, bookmarkId, useStore, wordId } from './store';
 
 interface ReaderProps {
@@ -11,6 +11,46 @@ interface ReaderProps {
 interface DeSelection {
   sentenceId: string;
   tokenIndex: number;
+}
+
+interface Occurrence {
+  sentenceIdx: number;
+  sentenceId: string;
+  tokenIndex: number;
+  text: string;
+  verse: number;
+  sentenceText: string;
+}
+
+function ParadigmTable({ paradigm, currentForm }: { paradigm?: Paradigm; currentForm: string }) {
+  if (!paradigm) return <p className="text-meta">Keine Flexionstabelle verfügbar.</p>;
+  if (paradigm.kind !== 'table' || !paradigm.columns || !paradigm.rows) {
+    return <p className="text-meta">{paradigm.note}</p>;
+  }
+  return (
+    <div className="paradigm">
+      <h3>{paradigm.title}</h3>
+      {paradigm.note && <p className="text-meta">{paradigm.note}</p>}
+      <div className="paradigm-scroll">
+        <table>
+          <thead>
+            <tr>{paradigm.columns.map((c) => <th key={c}>{c}</th>)}</tr>
+          </thead>
+          <tbody>
+            {paradigm.rows.map((row, i) => (
+              <tr key={i}>
+                {row.map((cell, j) => (
+                  <td key={j} className={j > 0 && cell.toLowerCase() === currentForm ? 'current-form' : ''}>
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
 }
 
 function Essays({ markdown }: { markdown: string }) {
@@ -35,6 +75,8 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
   const [hoveredLa, setHoveredLa] = useState<number | null>(null);
   const [showEssays, setShowEssays] = useState(false);
   const [essays, setEssays] = useState<string | null>(null);
+  const [fullView, setFullView] = useState(false);
+  const pendingToken = useRef<number | null>(null);
 
   const sentence = content.latin[sentenceIdx];
   const sentenceText = sentence.tokens.map((t) => t.text).join(' ');
@@ -47,8 +89,17 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
     setSelectedLa(null);
     setSelectedDe(null);
     setHoveredLa(null);
+    setFullView(false);
     actions.updateProgress(content.manifest.id, sentenceIdx, content.latin.length);
+    if (pendingToken.current !== null) {
+      setSelectedLa(pendingToken.current);
+      pendingToken.current = null;
+    }
   }, [sentenceIdx, content.manifest.id, content.latin.length]);
+
+  useEffect(() => {
+    setFullView(false);
+  }, [selectedLa, selectedDe]);
 
   useEffect(() => {
     if (!showEssays || essays !== null || !content.manifest.files.essays) return;
@@ -111,6 +162,36 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
     selectedDe && selectedDeSentence
       ? selectedDeSentence.alignment.map.filter(([, de]) => de === selectedDe.tokenIndex).map(([la]) => sentence.tokens[la])
       : [];
+
+  const occurrences = useMemo<Occurrence[]>(() => {
+    if (!selectedToken) return [];
+    const result: Occurrence[] = [];
+    content.latin.forEach((s, si) => {
+      s.tokens.forEach((t) => {
+        if (t.lemma === selectedToken.lemma && !(s.id === sentence.id && t.i === selectedToken.i)) {
+          result.push({
+            sentenceIdx: si,
+            sentenceId: s.id,
+            tokenIndex: t.i,
+            text: t.text,
+            verse: t.v,
+            sentenceText: s.tokens.map((x) => x.text).join(' '),
+          });
+        }
+      });
+    });
+    return result;
+  }, [content.latin, selectedToken, sentence.id]);
+
+  const openOccurrence = (target: Occurrence) => {
+    if (target.sentenceIdx === sentenceIdx) {
+      setSelectedLa(target.tokenIndex);
+      setSelectedDe(null);
+    } else {
+      pendingToken.current = target.tokenIndex;
+      setSentenceIdx(target.sentenceIdx);
+    }
+  };
 
   const wordDisplay = (t: LatinToken) => (settings.macrons ? t.textMacron : t.text);
   const bookmarked = store.bookmarks.some((b) => b.id === bookmarkId(content.manifest.id, sentence.id));
@@ -251,6 +332,34 @@ export default function Reader({ content, initialSentence, onBack }: ReaderProps
                     <br />
                     {content.dictionary[selectedToken.lemma].gloss}
                   </p>
+                )}
+                <p>
+                  <button className="linklike" onClick={() => setFullView((v) => !v)}>
+                    {fullView ? '↑ Kompakte Ansicht' : 'Vollansicht: Flexion & Vorkommen ↓'}
+                  </button>
+                </p>
+                {fullView && (
+                  <div className="full-view">
+                    <ParadigmTable
+                      paradigm={content.dictionary[selectedToken.lemma]?.paradigm}
+                      currentForm={selectedToken.norm}
+                    />
+                    <h3>Vorkommen in diesem Text</h3>
+                    {occurrences.length === 0 ? (
+                      <p className="text-meta">Keine weiteren Vorkommen dieses Lemmas im Text.</p>
+                    ) : (
+                      <ul className="occurrence-list">
+                        {occurrences.map((o, idx) => (
+                          <li key={idx}>
+                            <button className="linklike" onClick={() => openOccurrence(o)}>
+                              {o.sentenceId}, Vers {o.verse}: {o.text}
+                            </button>
+                            <div className="sentence-quote">{o.sentenceText}</div>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
                 )}
                 <p>
                   <button className="save-word" onClick={() => toggleSaveWord(selectedToken)}>

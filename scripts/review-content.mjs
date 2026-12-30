@@ -8,6 +8,9 @@ const args = process.argv.slice(2);
 const onlySentence = args.includes('--sentence')
   ? args[args.indexOf('--sentence') + 1]
   : null;
+const lemmaArg = args.includes('--lemma')
+  ? args[args.indexOf('--lemma') + 1]
+  : null;
 
 const errors = [];
 const fail = (msg) => errors.push(msg);
@@ -140,6 +143,31 @@ for (const entry of JSON.parse(readFileSync(join(root, 'public', 'content', 'ind
   validateText(text);
   if (errors.length > before) {
     failed = true;
+    continue;
+  }
+  if (lemmaArg) {
+    const entry = text.dictionary.lemmas[lemmaArg];
+    if (!entry) {
+      console.error(`lemma not found: ${lemmaArg}`);
+      failed = true;
+      continue;
+    }
+    console.log(`\n=== ${lemmaArg} ===`);
+    console.log(entry.forms);
+    console.log(entry.gloss);
+    const p = entry.paradigm;
+    if (!p) {
+      console.log('(kein Paradigma)');
+      continue;
+    }
+    console.log(p.title);
+    if (p.note) console.log('Note:', p.note);
+    if (p.kind === 'table' && p.columns && p.rows) {
+      console.log(p.columns.join(' | '));
+      for (const r of p.rows) console.log(r.join(' | '));
+    } else {
+      console.log('Kind:', p.kind);
+    }
     continue;
   }
   console.log(render(text));
