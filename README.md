@@ -4,7 +4,7 @@ Single-user PWA for re-entering and deepening Latin by reading classical texts:
 click any word for meaning, morphology, lemma and translation, with aligned
 parallel views. German UI first; Latin text is language-independent.
 
-## Stack
+## Stack: 
 
 React 18 + TypeScript + Vite, PWA via `vite-plugin-pwa` (offline app shell + text JSON).
 Plain CSS, serif-first calm theme. Supabase auth/data comes in a later milestone;
