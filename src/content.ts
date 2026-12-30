@@ -48,10 +48,19 @@ export interface DeSentence {
   alignment: { la: string; map: [number, number][] };
 }
 
+export interface Paradigm {
+  kind: 'table' | 'none' | 'flag';
+  title: string;
+  note?: string;
+  columns?: string[];
+  rows?: string[][];
+}
+
 export interface DictionaryEntry {
   pos: string;
   forms: string;
   gloss: string;
+  paradigm?: Paradigm;
 }
 
 export interface SourceEntry {

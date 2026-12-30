@@ -238,3 +238,13 @@ h1 { color: var(--accent); margin-bottom: 0; }
 }
 .account-message { font-size: 0.9rem; color: #6b6255; }
 .account code { background: var(--accent-soft); padding: 0 0.25rem; border-radius: 4px; font-size: 0.85em; }
+
+.full-view { margin-top: 0.5rem; border-top: 1px solid var(--line); padding-top: 0.5rem; }
+.full-view h3, .paradigm h3 { color: var(--accent); font-size: 1.05rem; margin: 0.5rem 0 0.25rem; }
+.paradigm-scroll { overflow-x: auto; }
+.paradigm table { border-collapse: collapse; font-size: 0.9rem; width: 100%; }
+.paradigm th, .paradigm td { border: 1px solid var(--line); padding: 0.2rem 0.45rem; text-align: left; }
+.paradigm th { background: var(--accent-soft); color: var(--accent); }
+.paradigm td.current-form { background: #f3e2b8; font-weight: bold; }
+.occurrence-list { list-style: none; padding: 0; }
+.occurrence-list li { margin-bottom: 0.5rem; }

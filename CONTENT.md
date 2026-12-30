@@ -62,6 +62,29 @@ German sentences (s009 → de-s009a + de-s009b).
 - Dictionary glosses are compiled by the curator based on standard school dictionaries
   (Georges, Lewis & Short); they are **not** a direct extraction from Georges.
 
+## Paradigms (word-card full view)
+
+Each `dictionary.json` lemma has a `paradigm` object used by the word card's full view:
+
+- `kind: "table"` — `title`, optional `note`, `columns`, `rows` (noun: Kasus × Singular/Plural;
+  adjective/pronoun: Kasus × Sg./Pl. × m/f/n; verb: Person × Präsens/Imperfekt/Perfekt).
+  The current token form is highlighted in the table when it appears there.
+- `kind: "none"` — uninflected word class (prepositions, adverbs, …).
+- `kind: "flag"` — paradigm **not yet verified**, shown as a review note instead of a table.
+
+Tables are curator-made: regular patterns are rule-generated, irregulars (sum, possum, infero,
+deponents, pronouns) are explicit. **Flagged for manual review: `laniger`, `mensis`, `sitis`.**
+Defective verbs (`inquam`, `aio`, `quaeso`) list only attested forms.
+
+Inspect any lemma with:
+
+```
+npm run review:content -- --lemma compello
+```
+
+The full view also lists every other occurrence of the lemma in the text; clicking one
+navigates to that sentence and opens that word.
+
 ## Review workflow
 
 ```
