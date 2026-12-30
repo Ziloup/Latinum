@@ -29,5 +29,19 @@ npm run icons           # regenerate PWA icons
 - Milestone 2 (learning layer): connected-word highlighting (adj-noun, subj-verb,
   prep-obj), per-word saving with global word list, filters and CSV export,
   reading progress, sentence bookmarks with notes, context essays.
-  User data is stored local-first (localStorage); Supabase auth/sync is a separate step.
+- Account & sync: Supabase Auth (email + password, single user) with local-first
+  storage. When signed in, changes are pushed to Supabase and server data is
+  merged on login / via "Jetzt synchronisieren".
 - See [CONTENT.md](CONTENT.md) for the content schema, sources and curation decisions.
+
+## Supabase setup
+
+The schema lives in `supabase/migrations/0001_latinum_schema.sql`:
+`profiles`, `reading_progress`, `word_list`, `bookmarks`, `settings` — all with
+row level security scoped to `auth.uid()`.
+
+1. Copy `.env.example` to `.env.local` and fill in `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_ANON_KEY` from your Supabase project (Project Settings → API).
+   `.env.local` is gitignored — never commit credentials (this repo is public).
+2. Without these values the app works fully local-first and shows a setup note
+   on the home screen; with them you can register/sign in under "Konto & Sync".

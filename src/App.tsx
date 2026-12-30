@@ -3,12 +3,16 @@ import { listManifests, loadText, type Manifest, type TextContent } from './cont
 import Reader from './Reader';
 import Words from './Words';
 import Bookmarks from './Bookmarks';
+import Account from './Account';
+import { useSession } from './auth';
+import { activateSync, deactivateSync } from './sync';
 import { useStore } from './store';
 
 type Screen = 'home' | 'words' | 'bookmarks';
 
 export default function App() {
   const store = useStore();
+  const session = useSession();
   const [manifests, setManifests] = useState<Manifest[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [screen, setScreen] = useState<Screen>('home');
@@ -17,6 +21,11 @@ export default function App() {
   useEffect(() => {
     listManifests().then(setManifests).catch((e) => setError(String(e)));
   }, []);
+
+  useEffect(() => {
+    if (session) activateSync(session);
+    else deactivateSync();
+  }, [session]);
 
   const openText = (textId: string, sentenceIdx = 0) => {
     loadText(textId)
@@ -52,6 +61,8 @@ export default function App() {
         <button className="linklike" onClick={() => setScreen('words')}>Wortliste ({store.words.length})</button>
         <button className="linklike" onClick={() => setScreen('bookmarks')}>Lesezeichen ({store.bookmarks.length})</button>
       </nav>
+
+      <Account />
 
       {!manifests ? (
         <p>Lade …</p>
